@@ -46,6 +46,10 @@ save
 
 show firewall [name] [lan-to-dmz] # [] means optional
 
+## Showing firewall interfaces
+
+show interfaces
+
 ## Setting firewall rule
 
 set firewall name 'name' rule <1-9999> action accept
