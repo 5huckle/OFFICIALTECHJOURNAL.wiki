@@ -1,4 +1,6 @@
 # Troubleshooting
 
-### Problem
-test
+## Issues
+
+### Can't join WKS01 to Domain
+
