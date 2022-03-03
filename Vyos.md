@@ -1,20 +1,20 @@
-# Vyos setup
+# Vyos Basic Setup
 
-## SETTING A HOSTNAME
+## Setting Hostname
 configure 
 set system host-name 'fw01-jibreel'
 commit
 save
 exit
 
-## CHANGING PASSWORD
+## Changing Password
 configure
 set system login user [user] authentication plaintext-password [password]
 commit
 save
 exit
 
-## SETTING IP
+## Setting IP
 
 1. First, delete all dhcp addressess
 delete interfaces ethernet eth0 address dhcp
@@ -32,9 +32,9 @@ commit
 save
 
 
-## FIREWALL
+# FIREWALL
 
-### TIPS AND TRICKS
+## Tips and Tricks
 
   * State Established Enable is only for the return network. In other words 
   
@@ -42,15 +42,15 @@ save
   
   * 
 
-### Showing firewall rules
+## Showing firewall rules
 
 show firewall [name] [lan-to-dmz] # [] means optional
 
-### Setting firewall rule
+## Setting firewall rule
 
 set firewall name 'name' rule <1-9999> action accept
 
-### Setting Firewall Zone
+## Setting Firewall Zone
 set zone-policy zone DMZ from LAN firewall name LAN-TO-DMZ 
 set zone-policy zone LAN from DMZ firewall name DMZ-TO-LAN
 
