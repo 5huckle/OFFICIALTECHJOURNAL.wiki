@@ -65,11 +65,20 @@ set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 172.16.50.0/29
 set nat source rule 10 translation address masquerade
 
-set service dns forwading listen-address 172.16.50.2
+set service dns forwarding listen-address 172.16.50.2
 set service dns forwarding allow-from 172.16.50.0/29
 set service dns forwarding system
 commit
 save
+
+## Port Forwarding
+set nat destination rule 10 description http->web01
+set nat destination rule 10 destination port 80
+set nat destination rule 10 inbound-interface eth0
+set nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address 172.16.50.3
+set nat destination rule 10 port 80 
+
 
 
 ## Set Service
