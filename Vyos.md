@@ -17,15 +17,19 @@ exit
 ## Setting IP
 
 1. First, delete all dhcp addressess
+
 delete interfaces ethernet eth0 address dhcp
 
 2. Second, Set a description of the interface
+
 set interfaces ethernet eth0 description 'lorem ipsum'
 
 3. Third, set IP
+
 set interfaces ethernet eth0 address IP/MASK
 
 4. Lastly, set gateway and dns
+
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
 commit
