@@ -86,7 +86,7 @@ set firewall name WAN-to-DMZ rule 25 description 'ssh-->jump'
 set firewall name WAN-to-DMZ rule 25 destination address '172.16.50.4'
 set firewall name WAN-to-DMZ rule 25 destination port '22'
 set firewall name WAN-to-DMZ rule 25 protocol 'tcp'
-set firewall name WAN-to-DMZ rule 25 source address '10.0.27.34'
+set firewall name WAN-to-DMZ rule 25 source address '10.0.17.34'
 
 # DMZ-to-WAN
 set firewall name DMZ-to-WAN default-action 'drop'
