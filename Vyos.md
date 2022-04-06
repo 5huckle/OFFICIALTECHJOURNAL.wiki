@@ -59,7 +59,8 @@ show interfaces
 set firewall name 'name' rule <1-9999> action accept
 
 ## Setting Firewall Zone
-set zone-policy zone DMZ from LAN firewall name LAN-TO-DMZ 
+set zone-policy zone DMZ from LAN firewall name LAN-TO-DMZ
+
 set zone-policy zone LAN from DMZ firewall name DMZ-TO-LAN
 
 ## NAT AND DNS FORWARDING
