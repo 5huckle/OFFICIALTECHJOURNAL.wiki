@@ -13,5 +13,5 @@ show configuration commands | grep -v "syslog global\|ntp\|login\|console\|confi
 
 [Week 8 Edge01](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Edge01-Configuration-Week-8)
 
-[Week 9 Edge01]
+[Week 9 Edge01](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Week-9-Edge-Config)
 
