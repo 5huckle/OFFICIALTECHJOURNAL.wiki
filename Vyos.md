@@ -59,6 +59,7 @@ show interfaces
 set firewall name <name> <action> 
 
 ## Setting Firewall Zone
+set zone-policy zone DMZ interface 'eth1'
 
 set zone-policy zone DMZ from LAN firewall name LAN-TO-DMZ
 
