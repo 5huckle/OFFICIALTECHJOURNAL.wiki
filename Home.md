@@ -8,3 +8,8 @@ Welcome to the OFFICIALTECHJOURNAL wiki!
 
 ## Weekly Configurations
 
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
+
+[Week 8 Edge01]
+[Week 9 Edge01]
+
