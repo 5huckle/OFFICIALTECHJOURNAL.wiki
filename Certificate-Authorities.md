@@ -11,6 +11,8 @@ A certificate authority is a trusted server that signs web certificates to pass 
 * Internet connection is a must
 * Ensure there is a named user with administrative privileges (so we can SCP to and from them)
 
+* A helpful page for understanding rich rules on a local firewall [here](https://www.computernetworkingnotes.com/linux-tutorials/firewalld-rich-rules-explained-with-examples.html)
+
 ### Configuration
 
 1. Install OpenSSL
