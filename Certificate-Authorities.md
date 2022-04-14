@@ -42,6 +42,14 @@ Make sure the entries match the previous prompts
 
 6. SCP the csr file to the Certificate Authority
 
-![Balls](file:///Users/5huckles/Desktop/Screen%20Shot%202022-04-14%20at%2011.58.52%20AM.png)
+[SCP commands here](http://www.hypexr.org/linux_scp_help.php)
+
+7. On the Certificate Authority Server, sign the certificate
+
+openssl ca -out websrv.crt -infiles websrv.csr
+
+8. SCP the websrv.crt file back to the web server
+
+
 
 
