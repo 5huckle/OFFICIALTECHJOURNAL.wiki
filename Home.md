@@ -5,6 +5,7 @@ Welcome to the OFFICIALTECHJOURNAL wiki!
 
 [Sec-350](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/SEC350)
 
+[SEC335](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/SEC335)
 
 ## Weekly Configurations
 
