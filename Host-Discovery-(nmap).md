@@ -1,5 +1,7 @@
 ## Syntax Tips:
 
+grep -v \# (how to exclude code from grep)
+
 ### nmap
 
 nmap can scan a range of ip addresses
