@@ -1,2 +1,5 @@
 ![ACT-2 1-2](https://user-images.githubusercontent.com/71235453/189780760-762af1d8-f117-4679-b8a9-4ecf615b4378.PNG)
+
+(How to ping a range of IP addresses and flush the important information to a file)
+
 ![ACT-2 1-6](https://user-images.githubusercontent.com/71235453/189780854-ab0076f2-489e-4f80-b7d1-af36cdf9bbed.PNG)
