@@ -1,3 +1,5 @@
+Use Edit view to see intact code
+
 #!/bin/bash 
 
 hostfile=$1
