@@ -21,3 +21,21 @@ nmap can scan a range of ip addresses
 ## Code Examples
 
 
+## nmap useful options
+
+-A: Enable OS detection, version detection, script scanning, and traceroute
+
+-sL: List Scan - simply list targets to scan
+
+-sn: Ping Scan - disable port scan
+
+-Pn: Treat all hosts as online -- skip host discovery
+
+-p <port ranges>: Only scan specified ports
+
+-O: Enable OS detection
+
+-sV: Probe open ports to determine service/version info
+
+-S <IP_Address>: Spoof source address
+
