@@ -16,3 +16,8 @@ nmap can scan a range of ip addresses
 ![ACT-2 1-6](https://user-images.githubusercontent.com/71235453/189780854-ab0076f2-489e-4f80-b7d1-af36cdf9bbed.PNG)
 
 (Using nmap to scan 'alive' hosts)
+
+
+## Code Examples
+
+
