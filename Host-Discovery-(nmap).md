@@ -39,7 +39,7 @@ sudo nmap x.x.x.x -p 3389
 
 -Pn: Treat all hosts as online -- skip host discovery
 
--p <port ranges>: Only scan specified ports
+-p <port ranges>: Only scan specified ports. Can scan multiple ports separated by a , (i.e 80,53,443,3389)
 
 -O: Enable OS detection
 
