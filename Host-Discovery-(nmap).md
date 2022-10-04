@@ -47,3 +47,9 @@ sudo nmap x.x.x.x -p 3389
 
 -S <IP_Address>: Spoof source address
 
+
+## Reflection
+
+### Issues
+
+I did not have too many issues with this lab. I had issues with cyber.local, however those issues were resolved after changing my password.
