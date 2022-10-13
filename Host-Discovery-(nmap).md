@@ -48,6 +48,14 @@ sudo nmap x.x.x.x -p 3389
 -S <IP_Address>: Spoof source address
 
 
+## Troubleshooting
+
+Everytime you reset your kali box, you must restart wireguard
+
+ - sudo wg-quick up wg0
+
+
+
 ## Reflection
 
 ### Issues
