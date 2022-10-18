@@ -10,7 +10,7 @@ Welcome to the OFFICIALTECHJOURNAL wiki!
 
 ## Useful Pages
 
-(Github)[https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Github]
+[Github](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Github)
 
 
 ## Weekly Configurations
