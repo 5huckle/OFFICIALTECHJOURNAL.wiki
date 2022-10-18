@@ -7,6 +7,12 @@ Welcome to the OFFICIALTECHJOURNAL wiki!
 
 [Sec-335](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/SEC335)
 
+
+## Useful Pages
+
+(Github)[https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Github]
+
+
 ## Weekly Configurations
 
 show configuration commands | grep -v "syslog global\ |ntp\ |login\ |console\ |config\ |hw-id\ |loopback\ |conntrack"
