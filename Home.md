@@ -12,13 +12,3 @@ Welcome to the OFFICIALTECHJOURNAL wiki!
 
 [Github](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Github)
 
-
-## Weekly Configurations
-
-show configuration commands | grep -v "syslog global\ |ntp\ |login\ |console\ |config\ |hw-id\ |loopback\ |conntrack"
-
-
-[Week 8 Edge01](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Edge01-Configuration-Week-8)
-
-[Week 9 Edge01](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Week-9-Edge-Config)
-
