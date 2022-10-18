@@ -47,6 +47,9 @@ sudo nmap x.x.x.x -p 3389
 
 -S <IP_Address>: Spoof source address
 
+-oN/-oX/-oS/-oG <file>: Output scan in normal, XML, s|<rIpt kIddi3,
+     and Grepable format, respectively, to the given filename.
+
 
 ## Troubleshooting
 
