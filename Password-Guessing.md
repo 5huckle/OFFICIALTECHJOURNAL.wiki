@@ -16,6 +16,15 @@
 
 ## Dirb
 
+### What is dirb?
+
+dirb is a tool used to uncover hidden directories on web pages. 
+
+### Examples
+
+> dirb http://10.0.5.21/ -r
+
+-r turns off recursion
 
 ## grep
 
