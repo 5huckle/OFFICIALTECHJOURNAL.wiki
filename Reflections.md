@@ -16,3 +16,6 @@ I was unable to do nslookup on the specified servers for a long time. nslookup w
 This was one of the first labs where I was able to text actual exploits. I thoroughly enjoyed doing this lab and figuring out what was holding me up. I did not complete this lab on time either, but once I started working I was making decent time. I ran into some issues that I did not foresee like the /etc/passwd being relocated to /etc/passwd-. 
 
 The process of doing research and discovery was really fun. Seeing the information I have worked with previously used in new ways to open new prospects is very exciting to me. 
+
+
+## 5.1 Password Guessing 
