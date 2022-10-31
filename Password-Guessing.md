@@ -34,5 +34,12 @@ This command looks through file.txt for all words that begin with the letter 'S'
 Getting bilbo.baggins password
 
 
+<img width="820" alt="Screen Shot 2022-10-31 at 11 30 56 AM" src="https://user-images.githubusercontent.com/71235453/199047882-1ee1bd64-0024-428f-be55-191b4c2bbb8e.png">
+
+Getting samwise.gamgee password
+
+
+
+
 
 
