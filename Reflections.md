@@ -19,3 +19,11 @@ The process of doing research and discovery was really fun. Seeing the informati
 
 
 ## 5.1 Password Guessing 
+
+### Reflection
+
+
+
+### Troubleshooting
+
+My biggest issue with this lab honestly was trying to use SSH brute force. It took an excessive amount of time and did not even give me the right password. I believe I have the syntax right, but I don't know if my password files are good enough to work. I may have chosen the wrong words for the list initially but I don't know what the right words are so I can't say for sure. 
