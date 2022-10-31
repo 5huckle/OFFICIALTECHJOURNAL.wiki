@@ -9,12 +9,22 @@
 * 
 
 
+
 ## Cewl
 
 
 
 ## Dirb
 
+
+## grep
+
+
+### Examples
+
+> grep -E '\bS' file.txt > file2.txt
+
+This command looks through file.txt for all words that begin with the letter 'S', case sensitive, and outputs it into file2.txt. '\b' is a regex anchor that looks at the first letter of each word. 'S\b' is how you search for letters at the end of a word
 
 
 ## Hydra
