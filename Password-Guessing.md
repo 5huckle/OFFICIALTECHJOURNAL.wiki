@@ -12,6 +12,9 @@
 
 ## Cewl
 
+### What is Cewl?
+
+Cewl is pretty cool if I'm being honest. Cewl is a command-line tool that creates a wordlist of possible passwords derived from a webpage. Cewl wordlists are often extended and full of unlikely passwords as well as likely passwords, so some trimming will need to be done afterwards. Grep is an excellent tool for this. Grep examples below
 
 
 ## Dirb
@@ -26,7 +29,12 @@ dirb is a tool used to uncover hidden directories on web pages.
 
 -r turns off recursion
 
+
 ## grep
+
+### What is grep?
+
+Grep is essentially a search tool. Grep can be used to sift through files, directories, streams, pretty much anything and can return specified results. There are a lot of flags and arguments you can add to add a lot of detail to your search. You can also output grep outputs to text files. 
 
 
 ### Examples
@@ -37,6 +45,10 @@ This command looks through file.txt for all words that begin with the letter 'S'
 
 
 ## Hydra
+
+### What is hydra?
+
+### Examples 
 
 <img width="807" alt="Screen Shot 2022-10-31 at 11 09 06 AM" src="https://user-images.githubusercontent.com/71235453/199041863-7b3cf359-8985-4813-9735-14edbece53c3.png"> 
 
