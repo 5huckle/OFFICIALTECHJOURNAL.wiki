@@ -16,4 +16,6 @@ I will try the python3 server now because why not.
 
 UPDATE: I did not end up using the python3 server, instead I ended up using my ssh access to peregrin.took to move the desired files around where I wanted and used wget to extract them from the webserver. I do not understand how to execute a web shell yet so this was my alternative. This worked. 
 
-2. 
+2. Using wget from hostbox, target the desired file 
+
+> wget http://10.0.5.21/passwd (I moved the passwd file into /var/www/html to be able to do this)
