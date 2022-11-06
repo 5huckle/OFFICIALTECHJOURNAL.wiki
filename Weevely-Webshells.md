@@ -19,3 +19,10 @@ UPDATE: I did not end up using the python3 server, instead I ended up using my s
 2. Using wget from hostbox, target the desired file 
 
 > wget http://10.0.5.21/passwd (I moved the passwd file into /var/www/html to be able to do this)
+
+
+## Weevely
+
+### What is it?
+
+Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
