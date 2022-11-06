@@ -1,0 +1,19 @@
+## Webshells
+
+### How to do
+
+Currently working on it
+
+1. Using your webshell (simple-backdoor.php is a good one), upload it to the webserver
+
+> My first attempt will be to use scp to transfer simple-backdoor.php to the /var/www/html directory on 10.0.5.21 under an admin account and hope that it deploys it. 
+
+> scp simple-backdoor.php peregrin.took@10.0.5.21:/var/www/html
+
+UPDATE: This did not work as I do not have the sufficient privileges on the target box.
+
+I will try the python3 server now because why not.
+
+UPDATE: I did not end up using the python3 server, instead I ended up using my ssh access to peregrin.took to move the desired files around where I wanted and used wget to extract them from the webserver. I do not understand how to execute a web shell yet so this was my alternative.
+
+2. 
