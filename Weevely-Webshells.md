@@ -2,9 +2,7 @@
 
 ### How to do
 
-Currently working on it
-
-1. Using your webshell (simple-backdoor.php is a good one), upload it to the webserver
+1. Upload backdoor to desired webserver
 
 > My first attempt will be to use scp to transfer simple-backdoor.php to the /var/www/html directory on 10.0.5.21 under an admin account and hope that it deploys it. 
 
