@@ -14,6 +14,6 @@ UPDATE: This did not work as I do not have the sufficient privileges on the targ
 
 I will try the python3 server now because why not.
 
-UPDATE: I did not end up using the python3 server, instead I ended up using my ssh access to peregrin.took to move the desired files around where I wanted and used wget to extract them from the webserver. I do not understand how to execute a web shell yet so this was my alternative.
+UPDATE: I did not end up using the python3 server, instead I ended up using my ssh access to peregrin.took to move the desired files around where I wanted and used wget to extract them from the webserver. I do not understand how to execute a web shell yet so this was my alternative. This worked. 
 
 2. 
