@@ -10,7 +10,11 @@ Use FTP to connect to desired web server via ip address
 
 > Note: If the server is anonymous, the username is 'anonymous' and the password is left blank
 
+Use put / mput to upload your file to the server
 
+> put /home/champuser/System42.php
+
+***
 
 ## Weevely
 
@@ -18,6 +22,7 @@ Use FTP to connect to desired web server via ip address
 
 Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
 
+***
 
 ## Troubleshooting
 
@@ -36,3 +41,17 @@ UPDATE: I did not end up using the python3 server, instead I ended up using my s
 > wget http://10.0.5.21/passwd (I moved the passwd file into /var/www/html to be able to do this)
 
 For everything above, I was doing it on the wrong server. I am unable to use these techniques for the correct server. 
+
+***
+
+Another issue I was having was being unable to upload files to the target server due to a passive mode glitch. The fix was mput instead of put, which worked for some reason. 
+
+UPDATE: This did not work in the end, it was not a long term fix. I do not know what the cause of mput working was, but it only worked once, which is all I needed.
+
+***
+
+Another issue I was having was with weevely itself. It gave me an error involving padding. I ended up fixing potentially by adding 
+
+>base64.b64decode(s + b'==')
+
+to the end of the php file generated. However I'm not too sure if this was the right fix, or if it was the new file I created on my second attempt that just ended up working without any issues. 
