@@ -18,5 +18,13 @@ JtR is a password cracking tool that is able to decrypt hashes.
 
 Hint: Use Unshadow beforehand to crate this shadowfile
 
+***
+
+## Hashcat
+
+## What is it?
+
+Hashcat is another effective hash cracking tool used in password cracking. 
+
 
 
