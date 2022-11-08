@@ -1,1 +1,4 @@
-## 
+## Hashes
+
+### What is Salt
+
