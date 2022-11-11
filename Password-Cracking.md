@@ -18,6 +18,8 @@ JtR is a password cracking tool that is able to decrypt hashes.
 
 Hint: Use Unshadow beforehand to crate this shadowfile
 
+> unshadow password.txt shadow.txt > unshadow.txt
+
 ***
 
 ## Hashcat
@@ -27,6 +29,11 @@ Hint: Use Unshadow beforehand to crate this shadowfile
 Hashcat is another effective hash cracking tool used in password cracking. 
 
 ### Syntax
+
+>hashcat -m 1800 -a 0 -o cracked.txt unshadow.txt /usr/share/wordlists/rockyou.txt
+
+cracked passwords will be flushed into cracked.txt, the unshadowed passwords are in unshadow.txt, rockyou is the wordlist
+
 
 
 
