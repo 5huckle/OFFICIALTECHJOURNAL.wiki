@@ -33,6 +33,13 @@ My biggest issue with this lab honestly was trying to use SSH brute force. It to
 I managed to fix this issue, the issue was my wordlists as I predicted. After tinkering around with the initial small wordlists, I Was able to mangle the proper words and guess the correct password. 
 
 ***
+## 6.1 Password Cracking
+
+### Reflection
+
+I enjoyed this lab as well. I was a bit confused about what was happening with deliverable 5/6 where we used the python3 script, however I was able to replicate it. It was just that we had both the plaintext password and the hashed password, so that part seemed a big confusing but other than that it was just time consuming.
+
+***
 
 ## 8.1 Weevely
 
