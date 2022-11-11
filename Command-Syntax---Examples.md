@@ -11,3 +11,5 @@ Upload a file from local to remote
 >$ scp /home/ismail/db.txt ibaydan@192.168.1.10:/mnt/db.txt
 
 ### Examples
+
+***
