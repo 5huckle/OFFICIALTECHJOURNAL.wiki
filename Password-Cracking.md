@@ -20,6 +20,8 @@ Hint: Use Unshadow beforehand to crate this shadowfile
 
 > unshadow password.txt shadow.txt > unshadow.txt
 
+An Unshadow file is a username:password:shadow file. The password file consists of the contents of /etc/passwd while the shadow file is /etc/shadow
+
 ***
 
 ## Hashcat
