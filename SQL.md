@@ -7,3 +7,10 @@
 ### SQLi
 
 [This](https://dinohacks.blogspot.com/2019/09/audi-sqli-labs-lesson-1-walkthrough.html) is a very useful guide to the basics of sqli
+
+
+## MySQL
+
+### Syntax
+
+Well, there is a wizard you can use using --wizard which makes things very easy. The basics of it however involve a target URL, POST data (not required), level of enumeration and difficulty, and that was seemingly it.
