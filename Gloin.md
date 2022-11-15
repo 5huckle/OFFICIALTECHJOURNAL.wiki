@@ -22,3 +22,10 @@
 
 >![image](https://user-images.githubusercontent.com/71235453/201805403-dd1d61b5-b94f-4990-a849-59879584739b.png)
 
+- Attempting to use SQLi on the entrance page gave me access to the login successful page
+
+>![image](https://user-images.githubusercontent.com/71235453/201955594-66f51a25-9ab8-453d-b333-5c0cddefe767.png)
+>![image](https://user-images.githubusercontent.com/71235453/201955763-86c05e24-12ea-42c7-93fd-9aaa3df98180.png)
+
+ 
+
