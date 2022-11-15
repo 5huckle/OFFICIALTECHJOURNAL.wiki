@@ -22,6 +22,8 @@
 
 >![image](https://user-images.githubusercontent.com/71235453/201805403-dd1d61b5-b94f-4990-a849-59879584739b.png)
 
+### Gaining a foothold
+
 - Attempting to use SQLi on the entrance page gave me access to the login successful page
 
 >![image](https://user-images.githubusercontent.com/71235453/201955594-66f51a25-9ab8-453d-b333-5c0cddefe767.png)
@@ -30,6 +32,12 @@
 - Hash of password
 
 >![image](https://user-images.githubusercontent.com/71235453/201963563-13388f9b-e7c6-4db8-81dc-4083f9a7fd48.png)
+
+- SSH to login using the credentials
+
+### Traversing the System
+
+Luckily, I did not need to elevate to root. 
 
 
 
