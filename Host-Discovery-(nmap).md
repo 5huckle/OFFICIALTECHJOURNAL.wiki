@@ -4,7 +4,7 @@
 
 ## Syntax Tips:
 
-grep -v \# (how to exclude code from grep)
+grep -Ev \# (how to exclude code from grep)
 
 ### nmap
 
