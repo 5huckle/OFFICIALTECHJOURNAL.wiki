@@ -4,9 +4,6 @@ File permissions are a big part of security.
 
 Passwd (command) has access to /etc/passwd
 
-### C program to tell you what account is running what program
-
-
 ### Accessing Rocky
 
 Accessing rocky was easy. I tested what accounts were on the system and which weren't. Eventually I figured out I had access via my cyber.local account and used that to sign on. 
