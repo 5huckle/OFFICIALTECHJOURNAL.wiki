@@ -26,4 +26,10 @@ Follow the TCP stream of a packet between the target and host box
 
 ### Reverse Shell Pippin
 
+Using Weevely ([Here's](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Weevely-Webshells) a reference), generate a weevely backdoor and upload it to the target server via FTP
+
+> ftp -i 10.0.5.25
+
+
+
 
