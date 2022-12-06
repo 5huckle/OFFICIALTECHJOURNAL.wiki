@@ -13,3 +13,10 @@ Step 2: Connect to your host box from the target server
 
 Step 3: On your host box, test a few commands underneath the listener. It should be executing on the target box and returning input to your host box
 
+***
+
+### Wireshark Traffic 
+
+![image](https://user-images.githubusercontent.com/71235453/205957970-cdf47eba-ed41-4f35-afe2-b0637670c92f.png)
+
+Follow the TCP stream of a packet between the target and host box
