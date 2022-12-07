@@ -33,7 +33,7 @@ Using Weevely ([Here's](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Weev
 *** 
 ## Windows Reverse Shell
 
-Something that I have come to learn about Windows is that the firewall denies first, asks questions later. To be able to do this one liner, you need to turn off Windows Anti Virus (AV)
+Something that I have come to learn about Windows is that the firewall denies first, asks questions later. To be able to do this one liner, you need to turn off Windows Anti Virus (AV). You do this through Windows Security
 
 ### Windows Reverse Shell One Liner (for CMD.exe)
 
