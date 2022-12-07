@@ -30,6 +30,9 @@ Using Weevely ([Here's](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Weev
 
 > ftp -i 10.0.5.25
 
+*** 
+
+### Python Reverse Shell
 
 
 
