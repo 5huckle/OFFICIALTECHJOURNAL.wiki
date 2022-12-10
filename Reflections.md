@@ -78,3 +78,15 @@ Another issue I was having was with weevely itself. It gave me an error involvin
 >base64.b64decode(s + b'==')
 
 to the end of the php file generated. However I'm not too sure if this was the right fix, or if it was the new file I created on my second attempt that just ended up working without any issues.
+
+***
+
+## 10.2 Nancurunir
+
+### Reflection
+
+I thought this lab was going to be far harder than it actually was. There was barely even an exploit I used, rather unsecured system allowing for basic connection exploits. I thoroughly enjoyed this lab. I had to do everything with no instructions. It was not as complicated as I expected and I never got lost like I expected.
+
+### Troubleshooting
+
+No issues except for not being able to SSH directly from my Kali box into the target box. However I mitigated this by SSHing into pippin first and using it as a jump box to the network.
