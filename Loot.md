@@ -23,8 +23,7 @@ administrator@10.0.5.31 |   |  
 admistrator | Moria2Featon6 | ssh
 ------------- | -------------------------------- | -------------
 Lab 10.2 |   |  
-
-gandalf | shallnotpass | httpd
-gandalf | gandalfthewhite
+gandalf | shallnotpass | http
+gandalf | gandalfthewhite | ssh
 
 <br class="Apple-interchange-newline">
