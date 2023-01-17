@@ -12,3 +12,5 @@
 * During week 2 get your redundant vrrp working (clients should likely have all three inside router ips listed in DNS) (10.0.5.1,10.0.5.2,10.0.5.3)
 * Produce a professional demo that touches all bases
 * Commit any changes to your vyos configs to git and reflect on your project
+
+# 
