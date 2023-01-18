@@ -27,5 +27,6 @@ After that, you should restart the server and hit f11 at the appropriate time to
 Allow a few minutes for set up on the back end, then follow along with the prompts until you reach the installation screen. Continue with the install and wait for the installation to finish
 ![image](https://user-images.githubusercontent.com/71235453/213241800-2645a197-6978-4f86-8396-5b7eed3e7d90.png)
 
-
+Remove the installer USB (installation media) and reboot the system via the prompt on screen
+![image](https://user-images.githubusercontent.com/71235453/213243448-8642e5f1-aeaa-4c30-bbbc-5637ce266174.png)
 
