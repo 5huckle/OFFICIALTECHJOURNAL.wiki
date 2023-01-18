@@ -24,4 +24,8 @@ Browse to remote control > iKVM/HTML5. This will launch the iKVM/HTML5 and allow
 After that, you should restart the server and hit f11 at the appropriate time to go into the boot menu. From there, select general boot and select the EXSi option
 ![image](https://user-images.githubusercontent.com/71235453/213239793-1245631a-ede0-4c7b-98a7-334afc3a5d10.png)
 
+Allow a few minutes for set up on the back end, then follow along with the prompts until you reach the installation screen. Continue with the install and wait for the installation to finish
+![image](https://user-images.githubusercontent.com/71235453/213241800-2645a197-6978-4f86-8396-5b7eed3e7d90.png)
+
+
 
