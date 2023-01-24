@@ -17,6 +17,10 @@
 
 # SETUP
 
+## VYOS 1
+
 ### Routing and DNS forwarding
 
 For these tasks, I went with my old notes from my [Sec350 Vyos Page](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Vyos). I followed the instructions there, substituting the IP addresses on the page for my own correct IP addresses.
+
+I repeated once more to set up the LAN network.
