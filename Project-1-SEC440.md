@@ -31,9 +31,9 @@ For web01, I needed to break into the root account using single user boot mode. 
 
 I used nmtui to set up networking and set the system hostname.
 
-IP:10.0.5.100/24
-Default Gateway:10.0.5.2
-DNS:10.0.5.2
+* IP:10.0.5.100/24
+* Default Gateway:10.0.5.2
+* DNS:10.0.5.2
 
 ![image](https://user-images.githubusercontent.com/71235453/214344554-fd4eeb17-b926-45d9-b369-3cff0bc79997.png)
 
