@@ -28,3 +28,12 @@ I repeated once more to set up the LAN network.
 ## WEB01
 
 For web01, I needed to break into the root account using single user boot mode. It was a very simple process actually, I just followed [this guide](https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/)
+
+I used nmtui to set up networking and set the system hostname.
+
+IP:10.0.5.100/24
+Default Gateway:10.0.5.2
+DNS:10.0.5.2
+
+![image](https://user-images.githubusercontent.com/71235453/214344554-fd4eeb17-b926-45d9-b369-3cff0bc79997.png)
+
