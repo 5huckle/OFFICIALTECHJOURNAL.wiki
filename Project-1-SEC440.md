@@ -19,4 +19,4 @@
 
 ### Routing and DNS forwarding
 
-For these tasks, I went with my old notes from my [Sec350 Vyos Page]()
+For these tasks, I went with my old notes from my [Sec350 Vyos Page](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Vyos)
