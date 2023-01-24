@@ -37,3 +37,4 @@ I used nmtui to set up networking and set the system hostname.
 
 ![image](https://user-images.githubusercontent.com/71235453/214344554-fd4eeb17-b926-45d9-b369-3cff0bc79997.png)
 
+At this point, I would consider this set up. However I was facing up to 77% packet loss, and I was informed that this meant there was probably an issue. 
