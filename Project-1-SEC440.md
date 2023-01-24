@@ -13,4 +13,10 @@
 * Produce a professional demo that touches all bases
 * Commit any changes to your vyos configs to git and reflect on your project
 
-# 
+***
+
+# SETUP
+
+### Routing and DNS forwarding
+
+For these tasks, I went with my old notes from my [Sec350 Vyos Page]()
