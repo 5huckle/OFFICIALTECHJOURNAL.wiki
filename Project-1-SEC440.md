@@ -24,3 +24,7 @@
 For these tasks, I went with my old notes from my [Sec350 Vyos Page](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Vyos). I followed the instructions there, substituting the IP addresses on the page for my own correct IP addresses.
 
 I repeated once more to set up the LAN network.
+
+## WEB01
+
+For web01, I needed to break into the root account using single user boot mode. It was a very simple process actually, I just followed [this guide](https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/)
