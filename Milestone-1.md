@@ -35,5 +35,5 @@ The next step required me to go to the computer rack in Joyce 310. I moved my en
 
 For the next section, I referred to videos created by Devin Paden linked below:
 * [ISOs and Networking](https://drive.google.com/file/d/1r6bujrOZ7dnxqd3UzOzuVM7TdkW5vgJW/view)
-*[Vyos config and VM setup](https://drive.google.com/file/d/1xE5TSWHIYzuGlV5yhCZU2DrlNIlxa1rf/view)
-*[xubuntu-wan config and milestone proof](https://drive.google.com/file/d/1_BXw4SkQWT5bwId2ht5f0pjPTxzlb8tp/view)
+* [Vyos config and VM setup](https://drive.google.com/file/d/1xE5TSWHIYzuGlV5yhCZU2DrlNIlxa1rf/view)
+* [Xubuntu-wan config and Milestone proof](https://drive.google.com/file/d/1_BXw4SkQWT5bwId2ht5f0pjPTxzlb8tp/view)
