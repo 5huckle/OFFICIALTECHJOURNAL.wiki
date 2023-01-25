@@ -31,3 +31,4 @@ Remove the installer USB (installation media) and reboot the system via the prom
 
 ![image](https://user-images.githubusercontent.com/71235453/213243448-8642e5f1-aeaa-4c30-bbbc-5637ce266174.png)
 
+
