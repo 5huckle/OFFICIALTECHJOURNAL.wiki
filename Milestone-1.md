@@ -33,3 +33,5 @@ Remove the installer USB (installation media) and reboot the system via the prom
 ***
 The next step required me to go to the computer rack in Joyce 310. I moved my entire Supermicro setup to Joyce to be on the 192.168.7 subnet. After allowing a few minutes for it to be set up, and changing the network adapter to the one that says 'connected, I was able to browse to the server via the IP address. 
 
+For the next section, I referred to videos created by Devin Paden linked below:
+* [ISOs and Networking](https://drive.google.com/file/d/1r6bujrOZ7dnxqd3UzOzuVM7TdkW5vgJW/view)
