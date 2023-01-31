@@ -25,6 +25,16 @@ For these tasks, I went with my old notes from my [Sec350 Vyos Page](https://git
 
 I repeated once more to set up the LAN network.
 
+### VRRP
+
+To setup VRRP on Vyos 1 (and 2), I used the following commands:
+
+* set high-availability vrrp group wangroup10 vrid 160
+* set high-availability vrrp group wangroup10 interface eth0
+* set high-availability vrrp group wangroup10 address 10.0.17.110/24
+
+For Vyos 2 I did the same, replacing the appropriate IPs
+
 ## WEB01
 
 For web01, I needed to break into the root account using single user boot mode. It was a very simple process actually, I just followed [this guide](https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/)
