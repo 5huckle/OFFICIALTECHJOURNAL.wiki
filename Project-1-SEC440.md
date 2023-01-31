@@ -43,6 +43,6 @@ The fix to this issue was to add a host based firewall rule allowing icmp into t
 
 ## VYOS 2
 
-I followed the same set up for VYOS 1.
+I followed the same set up for VYOS 1, replacing IPs as needed.
 
  
