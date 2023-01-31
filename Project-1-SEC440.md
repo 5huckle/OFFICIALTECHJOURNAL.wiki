@@ -29,11 +29,16 @@ I repeated once more to set up the LAN network.
 
 To setup VRRP on Vyos 1 (and 2), I used the following commands:
 
+* set high-availability vrrp group langroup10 vrid 160
+* set high-availability vrrp group langroup10 interface eth0
+* set high-availability vrrp group langroup10 address 10.0.17.110/24
+* set high-availability vrrp group langroup10 priority 200
 * set high-availability vrrp group wangroup10 vrid 160
 * set high-availability vrrp group wangroup10 interface eth0
 * set high-availability vrrp group wangroup10 address 10.0.17.110/24
+* set high-availability vrrp group wangroup10 priority 200
 
-For Vyos 2 I did the same, replacing the appropriate IPs
+For Vyos 2 I did the same, replacing the appropriate IPs. I also made the priority of Vyos 2 100 instead of 200
 
 ## WEB01
 
