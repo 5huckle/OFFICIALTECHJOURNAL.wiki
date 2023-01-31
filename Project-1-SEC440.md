@@ -41,8 +41,14 @@ At this point, I would consider this set up. However I was facing up to 77% pack
 
 The fix to this issue was to add a host based firewall rule allowing icmp into the system.
 
+### 2FA
+
+For two factor authentication, I followed [this guide](https://www.techrepublic.com/article/how-to-set-up-two-factor-authentication-on-centos-7/) for every single thing they said.
+
 ## VYOS 2
 
 I followed the same set up for VYOS 1, replacing IPs as needed.
+
+
 
  
