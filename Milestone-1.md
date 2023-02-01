@@ -48,5 +48,5 @@ For the next section, I referred to videos created by Devin Paden linked below:
 * [ISOs and Networking](https://drive.google.com/file/d/1r6bujrOZ7dnxqd3UzOzuVM7TdkW5vgJW/view)
 * [Vyos config and VM setup](https://drive.google.com/file/d/1xE5TSWHIYzuGlV5yhCZU2DrlNIlxa1rf/view)
 * [Xubuntu-wan config and Milestone proof](https://drive.google.com/file/d/1_BXw4SkQWT5bwId2ht5f0pjPTxzlb8tp/view)
-
+***
 Your new IP address for being on the Joyce network is 192.168.7.38. This is where you will browse to in order to access your Supermicro server.
