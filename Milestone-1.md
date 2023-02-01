@@ -1,8 +1,9 @@
-## Network Assignments
+## Network Assignments 
 
 <img width="1399" alt="Screen Shot 2023-02-01 at 9 43 41 AM" src="https://user-images.githubusercontent.com/71235453/216074303-2f3478f6-d157-4f2a-9b8b-869fb1f54a37.png">
 
 <img width="1395" alt="Screen Shot 2023-02-01 at 9 42 47 AM" src="https://user-images.githubusercontent.com/71235453/216074082-7149df34-0797-4bcd-8f06-2e34968b8f09.png">
+
 
 ## Server Setup
 
