@@ -17,7 +17,7 @@
 
 # SETUP
 
-## VYOS 1
+## VYOS 1 & 2
 
 ### Routing and DNS forwarding
 
@@ -60,9 +60,20 @@ The fix to this issue was to add a host based firewall rule allowing icmp into t
 
 For two factor authentication, I followed [this guide](https://www.techrepublic.com/article/how-to-set-up-two-factor-authentication-on-centos-7/) for every single thing they said.
 
-## VYOS 2
+***
 
-I followed the same set up for VYOS 1, replacing IPs as needed.
+## Tests
+
+1. From WAN, using arp, determine the real firewall host behind your virtual IP
+2. From xubuntu-lan, determine active firewall using tracepath 10.0.17.2
+3. Active WAN and LAN firewalls should be either vyos 1 or 2.
+4. Kill the active firewall (it should be vyos1 or vyos2 for the active WAN/LAN connections
+5. Port forwarding should work from WAN to a virtual IP that fronts a team of vyos firewalls ->Web01 
+5a. http (2 points)
+5b. ssh (2 points)
+5c. with MFA (1 point)
+6. xubuntu-lan should still be able to route to the internet (3 points)
+7. tracepath/traceroute from xubuntu-lan should show the first hop as the redundant firewall.
 
 
 
