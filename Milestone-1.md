@@ -1,3 +1,7 @@
+## Timeline of Events
+
+I only worked during class, I was unsure if I could work outside of class in all honesty. 
+
 ## Network Assignments 
 
 <img width="1399" alt="Screen Shot 2023-02-01 at 9 43 41 AM" src="https://user-images.githubusercontent.com/71235453/216074303-2f3478f6-d157-4f2a-9b8b-869fb1f54a37.png">
