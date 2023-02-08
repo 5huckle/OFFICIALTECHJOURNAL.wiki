@@ -8,5 +8,8 @@ I followed [this](https://drive.google.com/file/d/1Vi1lqm2gzWTyWyYnkAfKW7Rsj3C7-
 
 * SSH is not enabled by default, to enable it you have to go to Host Devices (left taskbar) > Actions (top middle taskbar) > Services > Enable SSH
 
-
 <img width="1673" alt="Screen Shot 2023-02-08 at 12 41 26 PM" src="https://user-images.githubusercontent.com/71235453/217609360-f42eb805-2d5e-4c16-b94e-2e5322994fcf.png">
+
+* Make sure to double check your setup with the video, ensure it is the right operating system and all the settings are configured the same way
+
+* If you get a recurring blue screen, keep attempting to uninstall and reinstall the correct ISO file using wget via ssh, try fidgeting with it until it works. That was how we fixed it the first time, no ascertainable cause. 
