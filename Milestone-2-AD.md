@@ -1,0 +1,12 @@
+## Intro
+
+This milestone mainly focused on the creation and set up of Active Directory on a newly provisioned Windows 2019 Server VM created in our ESXi host environment.
+
+### Setup
+
+I followed [this](https://drive.google.com/file/d/1Vi1lqm2gzWTyWyYnkAfKW7Rsj3C7-lWE/view) video for setup, however I did encounter a number of issues that were not specified in the video so let me specify them. 
+
+* SSH is not enabled by default, to enable it you have to go to Host Devices (left taskbar) > Actions (top middle taskbar) > Services > Enable SSH
+
+
+<img width="1673" alt="Screen Shot 2023-02-08 at 12 41 26 PM" src="https://user-images.githubusercontent.com/71235453/217609360-f42eb805-2d5e-4c16-b94e-2e5322994fcf.png">
