@@ -14,4 +14,8 @@ I followed [this](https://drive.google.com/file/d/1Vi1lqm2gzWTyWyYnkAfKW7Rsj3C7-
 
 * If you get a recurring blue screen, keep attempting to uninstall and reinstall the correct ISO file using wget via ssh, try fidgeting with it until it works. That was how we fixed it the first time, no ascertainable cause. 
 
+## Server Setup
+
+For Setting up my AD Server, I followed [this](https://drive.google.com/file/d/1Vi1lqm2gzWTyWyYnkAfKW7Rsj3C7-lWE/view) video.
+
 ## Requirements
