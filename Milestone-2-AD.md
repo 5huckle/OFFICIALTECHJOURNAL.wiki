@@ -18,4 +18,8 @@ I followed [this](https://drive.google.com/file/d/1Vi1lqm2gzWTyWyYnkAfKW7Rsj3C7-
 
 For Setting up my AD Server, I followed [this](https://drive.google.com/file/d/1Vi1lqm2gzWTyWyYnkAfKW7Rsj3C7-lWE/view) video.
 
+## Active Directory Setup
+
+Active Directory was intended to be set up through the GUI for this assignment to save time on future assignments, however I fell behind and I can't spare that time so I am just going to manually do everything via GUI and then create a script in the future if needed.
+
 ## Requirements
