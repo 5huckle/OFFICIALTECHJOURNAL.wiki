@@ -1,0 +1,10 @@
+## Requirements
+
+* Load balancers. If used should be placed in either the OPT or DMZ networks and traffic routed to the appropriate web resource on the LAN.
+  * HAproxy is a good one to use - but you can choose something else if you prefer
+  * Remember - you will likely need to set up VRRP for OPT or DMZ - as well as configure port forwarding rules for access from WAN to the load balancer(s)
+* web01 and web02 should have an index page that proclaims their hostname (example web01-hermoine, web02-hermione)
+* Web traffic from WAN should point to either web01 or web02.  If one of these servers goes down, the traffic should be routed to the other. 
+  * (HINT: that is what the load balancers can be used for!)
+* If one of your proxy servers falls over, service should not be interrupted but rather seamlessly move to the other proxy server.
+  * In other words, your load balancers should be a high availability pair.  One way to do that is essentially using VRRP on the servers (Hint: keepalived)
