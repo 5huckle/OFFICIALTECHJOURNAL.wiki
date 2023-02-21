@@ -8,3 +8,10 @@
   * (HINT: that is what the load balancers can be used for!)
 * If one of your proxy servers falls over, service should not be interrupted but rather seamlessly move to the other proxy server.
   * In other words, your load balancers should be a high availability pair.  One way to do that is essentially using VRRP on the servers (Hint: keepalived)
+
+## HAProxy 1 & 2 setup
+
+### Networking
+
+I followed [this](https://linuxize.com/post/how-to-configure-static-ip-address-on-ubuntu-20-04/) guide to set up a static IP address on HAProxy's ubuntu cloud 20.04 server.
+
