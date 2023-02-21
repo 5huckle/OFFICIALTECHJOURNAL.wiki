@@ -11,6 +11,8 @@
 
 ## HAProxy 1 & 2 setup
 
+First, I changed the root password. Then I configured static IP.
+
 ### Networking
 
 I followed [this](https://linuxize.com/post/how-to-configure-static-ip-address-on-ubuntu-20-04/) guide to set up a static IP address on HAProxy's ubuntu cloud 20.04 server.
