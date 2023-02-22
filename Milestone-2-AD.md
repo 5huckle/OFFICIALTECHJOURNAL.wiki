@@ -23,3 +23,23 @@ For Setting up my AD Server, I followed [this](https://drive.google.com/file/d/1
 Active Directory was intended to be set up through the GUI for this assignment to save time on future assignments, however I fell behind and I can't spare that time so I am just going to manually do everything via GUI and then create a script in the future if needed.
 
 ## Requirements
+
+* Add the Administrative user password
+* Change the segment to 480-WAN give it an ip of 10.0.17.4/24 and a hostname of dc1, you will want DNS and Gateway pointing to vyos:10.0.17.2 initially
+* Do remember to rename the computer before installing the forest if you didn't set it already.
+* Complete configuration using powershell/ssh from xubuntu-wan as deployer 
+  * Document all commands in your tech journal!
+* install adds (yourname.local)
+* install dns
+* create A and PTR entries for 
+  * vcenter.yourname.local at 10.0.17.3
+  * 480-fw as 10.0.17.2
+  * xubuntu-wan at 10.0.17.100
+  * dc1 (just PTR needs to be added) at 10.0.17.4
+* enable remote desktop via powershell
+* install dhcp services
+  * this is a good [reference](https://medium.com/@droidmlwr/install-ad-ds-dns-and-dhcp-using-powershell-on-windows-server-2016-ac331e5988a7)
+* create a dhcp scope from 10.0.17.101-150
+  * router should be 10.0.17.2
+  * dns server should be 10.0.17.4
+* make sure to create a named domain admin (yourname-adm.yourlastname.local)
