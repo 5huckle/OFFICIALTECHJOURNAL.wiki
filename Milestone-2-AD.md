@@ -46,7 +46,7 @@ Active Directory was intended to be set up through the GUI for this assignment t
   * ![image](https://user-images.githubusercontent.com/71235453/220673305-93b23383-d8c7-45d0-a70b-bce93274b5c1.png)
   * It was indeed a good reference
 
-* create a dhcp scope from 10.0.17.101-150
+* create a dhcp scope from 10.0.17.101-150 | ☑️ 
   * router should be 10.0.17.2
   * dns server should be 10.0.17.4
 * make sure to create a named domain admin (yourname-adm.yourlastname.local)
