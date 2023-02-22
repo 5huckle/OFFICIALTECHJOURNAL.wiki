@@ -24,13 +24,13 @@ Active Directory was intended to be set up through the GUI for this assignment t
 
 ## Requirements
 
-* Add the Administrative user password
-* Change the segment to 480-WAN give it an ip of 10.0.17.4/24 and a hostname of dc1, you will want DNS and Gateway pointing to vyos:10.0.17.2 initially
-* Do remember to rename the computer before installing the forest if you didn't set it already.
-* Complete configuration using powershell/ssh from xubuntu-wan as deployer 
-  * Document all commands in your tech journal!
-* install adds (yourname.local)
-* install dns
+* Add the Administrative user password | ☑️ 
+* Change the segment to 480-WAN give it an ip of 10.0.17.4/24 and a hostname of dc1, you will want DNS and Gateway pointing to vyos:10.0.17.2 initially | ☑️
+* Do remember to rename the computer before installing the forest if you didn't set it already. | ☑️
+* Complete configuration using powershell/ssh from xubuntu-wan as deployer | ☑️ 
+  * Document all commands in your tech journal! (Done via GUI)
+* install adds (yourname.local)| ☑️
+* install dns | ☑️
 * create A and PTR entries for 
   * vcenter.yourname.local at 10.0.17.3
   * 480-fw as 10.0.17.2
