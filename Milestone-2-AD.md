@@ -53,4 +53,4 @@ Active Directory was intended to be set up through the GUI for this assignment t
 ---
 This should've been the end of the lab, I should've been able to run through the test case demonstrated in [this](https://drive.google.com/file/d/1909z95Y5B2B4SbZ2PUw-BJgkSmVTxbFP/view) video, however I ran into some issues.
 
-My DNS was having some issues, I wasn't sure why,
+My DNS was having some issues, I wasn't sure why. After some testing and trouble shooting, I, with the help of my peers, discovered that I simply needed to restart the network. Don't forget to restart the network!
