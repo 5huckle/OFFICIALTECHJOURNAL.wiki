@@ -38,7 +38,8 @@ Active Directory was intended to be set up through the GUI for this assignment t
   * dc1 (just PTR needs to be added) at 10.0.17.4 | ☑️
 * enable remote desktop via powershell  | ☑️
   * ![image](https://user-images.githubusercontent.com/71235453/220666510-c8069db6-351b-483f-8880-399806d6e857.png)
-  * 
+  * Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
+  * Enable-NetFirewall -DisplayGroup "Remote Desktop"
 
 * install dhcp services
   * this is a good [reference](https://medium.com/@droidmlwr/install-ad-ds-dns-and-dhcp-using-powershell-on-windows-server-2016-ac331e5988a7)
