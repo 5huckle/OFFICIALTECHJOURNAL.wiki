@@ -50,3 +50,7 @@ Active Directory was intended to be set up through the GUI for this assignment t
   * router should be 10.0.17.2
   * dns server should be 10.0.17.4
 * make sure to create a named domain admin (yourname-adm.yourlastname.local)
+---
+This should've been the end of the lab, I should've been able to run through the test case demonstrated in [this](https://drive.google.com/file/d/1909z95Y5B2B4SbZ2PUw-BJgkSmVTxbFP/view) video, however I ran into some issues.
+
+My DNS was having some issues, I wasn't sure why,
