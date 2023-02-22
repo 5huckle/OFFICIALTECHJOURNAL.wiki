@@ -32,10 +32,10 @@ Active Directory was intended to be set up through the GUI for this assignment t
 * install adds (yourname.local)| ☑️
 * install dns | ☑️
 * create A and PTR entries for 
-  * vcenter.yourname.local at 10.0.17.3
-  * 480-fw as 10.0.17.2
-  * xubuntu-wan at 10.0.17.100
-  * dc1 (just PTR needs to be added) at 10.0.17.4
+  * vcenter.yourname.local at 10.0.17.3 | ☑️
+  * 480-fw as 10.0.17.2 | ☑️
+  * xubuntu-wan at 10.0.17.100 | ☑️
+  * dc1 (just PTR needs to be added) at 10.0.17.4 | ☑️
 * enable remote desktop via powershell
 * install dhcp services
   * this is a good [reference](https://medium.com/@droidmlwr/install-ad-ds-dns-and-dhcp-using-powershell-on-windows-server-2016-ac331e5988a7)
