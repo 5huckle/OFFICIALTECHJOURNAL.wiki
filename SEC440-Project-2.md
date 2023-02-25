@@ -9,6 +9,13 @@
 * If one of your proxy servers falls over, service should not be interrupted but rather seamlessly move to the other proxy server.
   * In other words, your load balancers should be a high availability pair.  One way to do that is essentially using VRRP on the servers (Hint: keepalived)
 
+## Vyos
+
+For Vyos, I had to make a few changes to allow this newly added network to communicate with the rest of the network:
+
+* I added the interface for the OPT network
+  * set interfaces 
+
 ## HAProxy 1 & 2 setup
 
 First, I changed the root password. Then I configured static IP.
@@ -16,4 +23,6 @@ First, I changed the root password. Then I configured static IP.
 ### Networking
 
 I followed [this](https://linuxize.com/post/how-to-configure-static-ip-address-on-ubuntu-20-04/) guide to set up a static IP address on HAProxy's ubuntu cloud 20.04 server.
+
+
 
