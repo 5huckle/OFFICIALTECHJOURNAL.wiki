@@ -13,8 +13,11 @@
 
 For Vyos, I had to make a few changes to allow this newly added network to communicate with the rest of the network:
 
+I used [this](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Vyos) as a guide for setting up the network.
+
 * I added the interface for the OPT network
-  * set interfaces 
+  * set interfaces ethernet eth2 description "OPT Network"
+  * set interfaces ethernet eth2 address 10.0.6.2/24
 
 ## HAProxy 1 & 2 setup
 
