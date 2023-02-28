@@ -23,9 +23,8 @@ I used [this](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Vyos) as a gui
 
 First, I changed the root password. Then I configured static IP.
 
-### Networking
-
 I followed [this](https://linuxize.com/post/how-to-configure-static-ip-address-on-ubuntu-20-04/) guide to set up a static IP address on HAProxy's ubuntu cloud 20.04 server.
 
+Then, I installed the HAProxy servers themselves on both HAProxy systems. I used [this](https://www.howtoforge.com/how-to-install-and-configure-haproxy-on-ubuntu-22-04/) guide as a reference for set up.
 
 
