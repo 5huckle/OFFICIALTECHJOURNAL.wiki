@@ -1,6 +1,6 @@
 # Intro
 
-This milestone will be focusing on setting up vCenter
+This milestone will be focusing on setting up vCenter. I used [this](https://drive.google.com/file/d/10-ZEVxxzkSnT_oes68sXKnrpwc8jPEZT/view) guide as a reference.
 
 ### Downloading the vCenter ISO into the corrent location + using downloaded ISO as host device for xubuntu-wan
 
