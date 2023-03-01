@@ -8,6 +8,12 @@ This milestone will be focusing on setting up vCenter. I used [this](https://dri
 
 ![image](https://user-images.githubusercontent.com/71235453/222180489-177e858b-f8db-4edf-b7f4-36d52656e13b.png)
 
+### Installing vCenter
+
+Assuming the first task completed successfully, now is time to install.
+
+![image](https://user-images.githubusercontent.com/71235453/222208484-52516896-3639-4201-826b-fecf13759a32.png)
+
 
 ### Deliverable
 
