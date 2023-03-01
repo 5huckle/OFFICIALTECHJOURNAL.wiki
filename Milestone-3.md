@@ -7,3 +7,8 @@ This milestone will be focusing on setting up vCenter
 ![image](https://user-images.githubusercontent.com/71235453/222179028-a300f669-6701-4bb8-bc6f-5728ec4ac6c0.png)
 
 ![image](https://user-images.githubusercontent.com/71235453/222180489-177e858b-f8db-4edf-b7f4-36d52656e13b.png)
+
+
+### Deliverable
+
+![image](https://user-images.githubusercontent.com/71235453/222205619-cbb7eca1-27a8-4304-94ca-0d9d61a79965.png)
