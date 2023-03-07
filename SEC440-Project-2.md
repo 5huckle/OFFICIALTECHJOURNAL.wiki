@@ -32,3 +32,5 @@ Then, I installed the HAProxy servers themselves on both HAProxy systems. I used
 
 I just encountered an issue where my Vyos and HAProxy boxes didn't acknowledge any input from me. No keyboard types or VM controls for any of them, couldn't figure out why. 
 
+Still haven't figured out the issue, however I did find a way to work around it. Accessing vCenter from my local computer rather than the school computer fixed it. 
+
