@@ -34,3 +34,6 @@ I just encountered an issue where my Vyos and HAProxy boxes didn't acknowledge a
 
 Still haven't figured out the issue, however I did find a way to work around it. Accessing vCenter from my local computer rather than the school computer fixed it. 
 
+***
+
+Another issue I encountered was haproxy exiting with an error code because the 0.0.0.0:80 was in use. I fixed this by turning off apache2. 
