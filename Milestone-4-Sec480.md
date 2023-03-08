@@ -7,7 +7,7 @@ This milestone will focus on VCenter AD Integration, PowerCLI and Linked Clones.
 * General Steps:
   * Set up AD Certificate Authority via Powershell
   * Make sure you have “-adm” account in AD
-    * check using: Get-ADUser -Filter 'Name -like "*jibreel*"'
+    * check using: Get-ADUser -Filter 'Name -like "*jibreel*"'. Use the -adm account for your active directory
   * Create “accounts” OU structure
   * Create vcenterldap service account
   * Create vcenter-admin AD group (add your -adm useer)
