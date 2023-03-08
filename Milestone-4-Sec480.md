@@ -27,6 +27,10 @@ Install-AdcsCertificationAuthority -CAType EnterpriseRootCa -CryptoProviderName 
 
 ![image](https://user-images.githubusercontent.com/71235453/223760395-db1256dc-feba-47ed-8ca9-2b8918c5408e.png)
 
+Then you need to navigate you your vCenter via xubuntu-wan internet browser. It will not be accessible via the public internet.
+
+Once you are there, click the three lines in the top left corner to open a drop down menu, click on the Administration tab and navigate down to Single Sign On > Configuration > Active Directory Domain. From there, Click Join Domain and enter the -adm account you identified earlier. 
+
 ![image](https://user-images.githubusercontent.com/71235453/223769130-67e75313-e871-45f3-9164-6c1558912162.png)
 
 
