@@ -19,7 +19,12 @@ Add your vcenter-admin account to SSO Users and Groups - Administrators in vcent
 
 ### Setting up AD CA via Powershell
 
-Use the following commands to install AD CA via Powershell. 
+Use the following commands to install AD CA via Powershell:
+
+Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools
+
+Install-AdcsCertificationAuthority -CAType EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage Provider" -KeyLength 2048 -HashAlgorithmName SHA256 -ValidityPeriod Years -ValidityPeriodUnits 3 
+
 ![image](https://user-images.githubusercontent.com/71235453/223760395-db1256dc-feba-47ed-8ca9-2b8918c5408e.png)
 
 ![image](https://user-images.githubusercontent.com/71235453/223769130-67e75313-e871-45f3-9164-6c1558912162.png)
