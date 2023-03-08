@@ -33,4 +33,9 @@ Once you are there, click the three lines in the top left corner to open a drop 
 
 ![image](https://user-images.githubusercontent.com/71235453/223769130-67e75313-e871-45f3-9164-6c1558912162.png)
 
+Then you have to reboot the node:
+
+* On the vSphere Client main page, click Administration > Deployment > System Configuration.
+* Under System Configuration, select a node from the list.
+* Click Reboot Node.
 
