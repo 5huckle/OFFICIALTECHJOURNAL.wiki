@@ -27,6 +27,12 @@ I followed [this](https://linuxize.com/post/how-to-configure-static-ip-address-o
 
 Then, I installed the HAProxy servers themselves on both HAProxy systems. I used [this](https://www.howtoforge.com/how-to-install-and-configure-haproxy-on-ubuntu-22-04/) guide as a reference for set up.
 
+### keepalived
+
+keepalived is a process that allows two routers to incrementally send a small ping to one another to keep eachother alive. This is useful for keeping redundant routers on standby when they are not actively in use. That is the purpose we are going to be using it for today. 
+
+I used [this[(https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/) source to install and implement keepalived
+
 
 ## Troubleshooting
 
