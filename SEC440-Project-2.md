@@ -43,3 +43,6 @@ Still haven't figured out the issue, however I did find a way to work around it.
 ***
 
 Another issue I encountered was haproxy exiting with an error code because the 0.0.0.0:80 was in use. I fixed this by turning off apache2. 
+*** 
+
+I have been encountering another issue that appeared out of nowhere and I have been spending weeks trying to figure it out. I think port 80 on xubuntu-wan closed because I can't curl anything at all. However curling from by vyos box allows me to get the appropriate results. I am still working on this, I did email my teacher before break explaining the issue I was having however I heard no response from them. So it is up to me to troubleshoot this. 
