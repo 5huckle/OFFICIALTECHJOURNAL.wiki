@@ -31,7 +31,7 @@ Then, I installed the HAProxy servers themselves on both HAProxy systems. I used
 
 keepalived is a process that allows two routers to incrementally send a small ping to one another to keep eachother alive. This is useful for keeping redundant routers on standby when they are not actively in use. That is the purpose we are going to be using it for today. 
 
-I used [this[(https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/) source to install and implement keepalived
+I used [this](https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/) source to install and implement keepalived
 
 
 ## Troubleshooting
@@ -46,3 +46,5 @@ Another issue I encountered was haproxy exiting with an error code because the 0
 *** 
 
 I have been encountering another issue that appeared out of nowhere and I have been spending weeks trying to figure it out. I think port 80 on xubuntu-wan closed because I can't curl anything at all. However curling from by vyos box allows me to get the appropriate results. I am still working on this, I did email my teacher before break explaining the issue I was having however I heard no response from them. So it is up to me to troubleshoot this. 
+
+The problem sort of resolved itself, I am not sure why but I am going with it just to be able to continue. 
