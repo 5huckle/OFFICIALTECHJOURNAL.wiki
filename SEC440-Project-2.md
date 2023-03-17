@@ -18,6 +18,7 @@ I used [this](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Vyos) as a gui
 * I added the interface for the OPT network
   * set interfaces ethernet eth2 description "OPT Network"
   * set interfaces ethernet eth2 address 10.0.6.2/24
+* 
 
 ## HAProxy 1 & 2 setup
 
