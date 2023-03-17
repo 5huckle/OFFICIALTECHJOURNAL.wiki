@@ -36,11 +36,7 @@ I used [this](https://www.questioncomputer.com/how-to-install-and-lab-keepalived
 
 ## Deliverables
 
-Set up web02, Install Apache on web02, Create http pages for web01 and web02 that shows their hostnames, Put vyos1 and vyos2 on the OPT network, add OPT setting to vyos, Put ha1 and ha2 on the OPT network, Configure VRRP for OPT, ha1 and ha2
-Set hostname and IP addresses on ha1 and ha2
-Set up keepalived between ha1 and ha2
-Change ip of port forwarding to ha proxy
-Set up vrrp on ha proxies
+Set up web02, Install Apache on web02, Create index.html pages for web01 and web02, add OPT setting to vyos, Put ha1 and ha2 on the OPT network, Configure VRRP for OPT, ha1 and ha2, Set hostname and IP addresses on ha1 and ha2, Set up keepalived between ha1 and ha2, Change ip of port forwarding to ha proxy, Set up vrrp for ha's
 
 2. 
 
