@@ -38,6 +38,3 @@ Then you have to reboot the node:
 * On the vSphere Client main page, click Administration > Deployment > System Configuration.
 * Under System Configuration, select a node from the list.
 * Click Reboot Node.
-
-https://docs.google.com/document/d/1jiWmOxLqRadDjHcPynXX9NxJjbporq95jzarDneUj20/edit
-
