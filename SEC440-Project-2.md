@@ -38,9 +38,11 @@ I used [this](https://www.questioncomputer.com/how-to-install-and-lab-keepalived
 
 Set up web02, Install Apache on web02, Create index.html pages for web01 and web02, add OPT setting to vyos, Put ha1 and ha2 on the OPT network, Configure VRRP for OPT, ha1 and ha2, Set hostname and IP addresses on ha1 and ha2, Set up keepalived between ha1 and ha2, Change ip of port forwarding to ha proxy, Set up vrrp for ha's
 
-2. 
+2. https://drive.google.com/file/d/1NlD82L--6rLExIGo4a5ZB8KtSTgSGDM8/view?usp=sharing
 
-3. 
+3. Configuration:
+
+  * I will use git to upload full configurations when I am back at tutoring. I was unable to install git on vyos and unable to ssh from any box into my vyos boxes but I will figure it out.
 
 
 ## Troubleshooting
