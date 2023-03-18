@@ -1,6 +1,9 @@
 # Intro
 
-Videos used for reference here: [1](https://drive.google.com/file/d/1hidm6J0JD0BKteSH7_CR6nLcD0Zog2Q2/view) and [2](https://drive.google.com/file/d/1FPIt_SxLR20r7mX_FRPLBJEfKcqs1Yn3/view)
+Videos used for reference here: 
+* Part one
+  * [1](https://drive.google.com/file/d/1hidm6J0JD0BKteSH7_CR6nLcD0Zog2Q2/view)
+  * [2](https://drive.google.com/file/d/1FPIt_SxLR20r7mX_FRPLBJEfKcqs1Yn3/view)
 
 This milestone will focus on VCenter AD Integration, PowerCLI and Linked Clones.
 
@@ -18,6 +21,8 @@ This milestone will focus on VCenter AD Integration, PowerCLI and Linked Clones.
     * Add new SSO Provider on vcenter (Active Directory over LDAP)
     * Need the proper “DNs” for users and groups OU’s in AD
 Add your vcenter-admin account to SSO Users and Groups - Administrators in vcenter
+
+## Part one
 
 ### Setting up AD CA via Powershell
 
@@ -60,3 +65,8 @@ Fill out the page to look like this (note: I did have some issues configuring th
 ![image](https://user-images.githubusercontent.com/71235453/226130964-ec457727-294b-436e-85d1-3e20ea379ee5.png)
 
 After that, go to single sign on>Users and Groups>Groups>Administrators>Add Members. You'll want to swtich the search domain from vsphere.local to jibreel.local, then you will be able to add the vcenter-admins group you created earlier into the administrator group. 
+
+***
+
+## Part two
+
