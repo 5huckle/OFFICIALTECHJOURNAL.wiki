@@ -39,6 +39,8 @@ Then you have to reboot the node:
 * Under System Configuration, select a node from the list.
 * Click Reboot Node.
 
+### Adding Admin group to vCenter
+
 After rebooting, use openssl to figure out and record your master key into a blank file, you will need this later. 
 
 > openssl s_client -connect dc1-jibreel:636 -showcerts
@@ -55,3 +57,4 @@ Fill out the page to look like this (note: I did have some issues configuring th
 
 ![image](https://user-images.githubusercontent.com/71235453/226130964-ec457727-294b-436e-85d1-3e20ea379ee5.png)
 
+After that, go to single sign on>Users and Groups>Groups>Administrators>Add Members. You'll want to swtich the search domain from vsphere.local to jibreel.local, then you will be able to add the vcenter-admins group you created earlier into the administrator group. 
