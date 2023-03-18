@@ -39,3 +39,5 @@ Then you have to reboot the node:
 * Under System Configuration, select a node from the list.
 * Click Reboot Node.
 
+https://docs.google.com/document/d/1jiWmOxLqRadDjHcPynXX9NxJjbporq95jzarDneUj20/edit
+
