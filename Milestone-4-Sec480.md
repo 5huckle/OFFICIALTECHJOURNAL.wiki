@@ -38,3 +38,18 @@ Then you have to reboot the node:
 * On the vSphere Client main page, click Administration > Deployment > System Configuration.
 * Under System Configuration, select a node from the list.
 * Click Reboot Node.
+
+After rebooting, use openssl to figure out and record your master key into a blank file, you will need this later. 
+
+> openssl s_client -connect dc1-jibreel:636 -showcerts
+
+Results should look like this
+
+![image](https://user-images.githubusercontent.com/71235453/226130406-463db60b-bb7b-4695-b730-1f9994622489.png)
+
+Next, we browse to vCenter>Administration>Single Sign On>Configuration>Add new identity
+
+Fill out the page to look like this (note: I did have some issues configuring this and verifying it due to an issue with the primary server URL, will be troubleshooting that but this is what is should look like.)
+
+![image](https://user-images.githubusercontent.com/71235453/226130964-ec457727-294b-436e-85d1-3e20ea379ee5.png)
+
