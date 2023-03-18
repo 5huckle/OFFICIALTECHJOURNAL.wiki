@@ -1,5 +1,7 @@
 # Intro
 
+Videos used for reference here: [1](https://drive.google.com/file/d/1hidm6J0JD0BKteSH7_CR6nLcD0Zog2Q2/view) and [2](https://drive.google.com/file/d/1FPIt_SxLR20r7mX_FRPLBJEfKcqs1Yn3/view)
+
 This milestone will focus on VCenter AD Integration, PowerCLI and Linked Clones.
 
 ## General Steps
