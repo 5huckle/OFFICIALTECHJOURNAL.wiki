@@ -51,5 +51,7 @@ Next, we browse to vCenter>Administration>Single Sign On>Configuration>Add new i
 
 Fill out the page to look like this (note: I did have some issues configuring this and verifying it due to an issue with the primary server URL, will be troubleshooting that but this is what is should look like.)
 
+(Update: the issue was I thought I had to decide on a new password rather than use my already configured password. It works now)
+
 ![image](https://user-images.githubusercontent.com/71235453/226130964-ec457727-294b-436e-85d1-3e20ea379ee5.png)
 
