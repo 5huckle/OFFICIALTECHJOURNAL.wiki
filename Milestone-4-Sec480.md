@@ -1,5 +1,7 @@
 # Intro
 
+https://docs.google.com/document/d/1jiWmOxLqRadDjHcPynXX9NxJjbporq95jzarDneUj20/edit
+
 Videos used for reference here: 
 * Part one
   * [1](https://drive.google.com/file/d/1hidm6J0JD0BKteSH7_CR6nLcD0Zog2Q2/view)
