@@ -169,5 +169,7 @@ Run through the same process as before for creating a snapshot
   * $linkedclone = "awx"
   * $linkedvm = New-VM -LinkedClone -Name $linkedclone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
 
+Set Network Adapter Address
 
+* $linkedvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-wan
 
