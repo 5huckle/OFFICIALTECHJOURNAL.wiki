@@ -7,3 +7,5 @@
 [Milestone 3](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Milestone-3)
 
 [Milestone 4](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Milestone-4-Sec480)
+
+[Milestone 5](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Milestone-5)
