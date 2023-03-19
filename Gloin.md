@@ -6,7 +6,7 @@
 
 >![image](https://user-images.githubusercontent.com/71235453/201802484-b0ef87e3-8688-44e1-a793-85ce970b6d61.png)
 
-- Website: https://10.0.5.31. Uses https instead of https
+- Website: https://10.0.5.31. Uses https instead of http
   - I discovered this using a simple nmap scan of open ports and service info
     - nmap -A -sV -oG openportsgloin.txt --open 10.0.5.31
 - Some hidden directories
