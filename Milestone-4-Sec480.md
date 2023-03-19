@@ -128,5 +128,17 @@ Final Result:
 
 ![image](https://user-images.githubusercontent.com/71235453/226149570-6f119d3c-65da-4080-a66c-b46658a47e1d.png)
 
+***
+
+## Part three
+
+Create new groups in vCenter. Inventory>480-devops. right click>New Folder>New VM and Template Folder
+
+![image](https://user-images.githubusercontent.com/71235453/226150560-7f9ca604-ebad-4142-9c13-106bc4d63f47.png)
+
+Download ubuntu iso file via 192.168.3.120:8000 to ESXI host
+
+![image](https://user-images.githubusercontent.com/71235453/226150536-95a10e53-b3fa-475d-8b1e-63a46ff0a802.png)
+
 
 
