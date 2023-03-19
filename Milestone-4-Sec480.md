@@ -159,3 +159,8 @@ Create the VM on your ESXi host box (https://192.168.7.38). Make sure the Compat
   * Network Adapter 1: VM Netowrk
   * CD/DVD Drive: Datastore ISO file
     * You will be brought back to the isos file, select datastore1-super21, click isos, look for the ubuntu-live-server iso, then click select
+
+Run through the same process as before for creating a snapshot
+
+
+
