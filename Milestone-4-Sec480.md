@@ -70,3 +70,47 @@ After that, go to single sign on>Users and Groups>Groups>Administrators>Add Memb
 
 ## Part two
 
+### Goals
+
+The goal of this milestone is to set up Powershell from Xubuntu-Wan and to get Ansible set up
+
+### Prep
+
+Using [this](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies/) source, set up Xubuntu dependencies for powercli and ansible>
+
+>sudo apt install sshpass python3-paramiko git
+>
+>sudo apt-add-repository ppa:ansible/ansible
+>
+>sudo apt update
+>
+>sudo apt install ansible
+>
+>ansible --version
+
+>cat >> ~/.ansible.cfg << EOF
+>                                                               
+>[defaults]
+>
+>host_key_checking = false
+>
+>EOF
+
+>sudo snap install powershell --classic
+
+Then use 'pwsh' to access the newly provisioned Powershell
+
+### Working with pwsh
+
+PLEASE DOUBLE CHECK EVERYTHING< IT WILL SAVE YOU A LOT OF TIME
+
+Grabbing base VM
+
+>$snapshot = Get-Snapshot -VM $vm -Name "Base"
+
+
+Creating a linked clone
+
+> $linkedClone = "{0}.linked" -f $vm.name
+
+output should be: dc1.linked
