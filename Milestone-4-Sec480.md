@@ -2,8 +2,12 @@
 
 Videos used for reference here: 
 * Part one
-  * [1](https://drive.google.com/file/d/1hidm6J0JD0BKteSH7_CR6nLcD0Zog2Q2/view)
-  * [2](https://drive.google.com/file/d/1FPIt_SxLR20r7mX_FRPLBJEfKcqs1Yn3/view)
+  * [Part 1](https://drive.google.com/file/d/1hidm6J0JD0BKteSH7_CR6nLcD0Zog2Q2/view)
+  * [Part 2](https://drive.google.com/file/d/1FPIt_SxLR20r7mX_FRPLBJEfKcqs1Yn3/view)
+* Part two
+  * [Video](https://drive.google.com/file/d/1liFbFGyNPJQTLrEnuhfQrf_aDJTpmwCa/view)
+* Part three
+  * [Video](https://drive.google.com/file/d/1QI9hFYprjYJ2Zrel1_W3v6BT-6fhaXV8/view)
 
 This milestone will focus on VCenter AD Integration, PowerCLI and Linked Clones.
 
