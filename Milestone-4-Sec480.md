@@ -132,6 +132,8 @@ Final Result:
 
 ## Part three
 
+[This](https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/) was the guide I used for set up
+
 Create new groups in vCenter. Inventory>480-devops. right click>New Folder>New VM and Template Folder
 
 ![image](https://user-images.githubusercontent.com/71235453/226150560-7f9ca604-ebad-4142-9c13-106bc4d63f47.png)
@@ -152,4 +154,4 @@ Create the VM on your ESXi host box (https://192.168.7.38). Make sure the Compat
   * Disk provisioning: Thin provisioned
   * Network Adapter 1: VM Netowrk
   * CD/DVD Drive: Datastore ISO file
-    * You will be brought back to the isos file, select datastore1-super21, click isos, look for the xubuntu-live-server iso, then click select
+    * You will be brought back to the isos file, select datastore1-super21, click isos, look for the ubuntu-live-server iso, then click select
