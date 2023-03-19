@@ -104,13 +104,19 @@ Then use 'pwsh' to access the newly provisioned Powershell
 
 PLEASE DOUBLE CHECK EVERYTHING< IT WILL SAVE YOU A LOT OF TIME
 
-Grabbing base VM
+***
 
->$snapshot = Get-Snapshot -VM $vm -Name "Base"
+Connecting to the server
 
+![image](https://user-images.githubusercontent.com/71235453/226148958-e0cb009e-cda5-467c-8008-33ab91a0e7fb.png)
 
 Creating a linked clone
 
-> $linkedClone = "{0}.linked" -f $vm.name
+* Assign Variables
+  * $vm = Get-VM -Name dc1
+  * $snapshot = Get-Snapshot -VM $vm -Name "Base"
+  * $vmhost = Get-VMHost -Name '192.168.7.38'
+  * $ds = Get-Datastore -Name "datastore1"
+  * $linkedClone = "{0}.linked" -f $vm.name
+    * running '$linkedclone' should give the output: dc1.linked
 
-output should be: dc1.linked
