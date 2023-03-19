@@ -141,4 +141,7 @@ Download ubuntu iso file via 192.168.3.120:8000 to ESXI host
 ![image](https://user-images.githubusercontent.com/71235453/226150536-95a10e53-b3fa-475d-8b1e-63a46ff0a802.png)
 
 
+Create the VM on your ESXi host box (https://192.168.7.38). Make sure the Compatibility, Guest OS Family, and Guest OS Version all match up
+
+![image](https://user-images.githubusercontent.com/71235453/226150801-ceefeb40-8165-4839-ad04-37783000d32d.png)
 
