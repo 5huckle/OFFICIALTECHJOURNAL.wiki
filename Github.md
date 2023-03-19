@@ -6,6 +6,4 @@ Git is a (I believe) terminal based program that allows you to upload, download,
 
 ### How to use
 
-https://drive.google.com/file/d/1y0iyWx-P1q6q15HjSm6xXo03RIUc1PtE/view useful video 
-
-1. 
+[This](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) is a guide by Github themselves
