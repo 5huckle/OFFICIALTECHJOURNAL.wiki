@@ -122,5 +122,10 @@ Creating a linked clone
   * $linkedvm = New-VM -LinkedClone -Name $linkedclone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
   * $newvm = New-VM -Name 'server.2019.gui.base' -VM $linkedvm -VMHost $vmhost -Datastore $ds
 
+Final Result:
+
+![image](https://user-images.githubusercontent.com/71235453/226149570-6f119d3c-65da-4080-a66c-b46658a47e1d.png)
+
+
 
 
