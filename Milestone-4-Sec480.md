@@ -119,4 +119,8 @@ Creating a linked clone
   * $ds = Get-Datastore -Name "datastore1"
   * $linkedClone = "{0}.linked" -f $vm.name
     * running '$linkedclone' should give the output: dc1.linked
+  * $linkedvm = New-VM -LinkedClone -Name $linkedclone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+  * $newvm = New-VM -Name 'server.2019.gui.base' -VM $linkedvm -VMHost $vmhost -Datastore $ds
+
+
 
