@@ -162,5 +162,12 @@ Create the VM on your ESXi host box (https://192.168.7.38). Make sure the Compat
 
 Run through the same process as before for creating a snapshot
 
+  * $vm = Get-VM -Name ubuntu-22.04-base
+  * $snapshot = Get-Snapshot -VM $vm -Name "Base"
+  * $vmhost = Get-VMHost -Name '192.168.7.38'
+  * $ds = Get-Datastore -Name "datastore1"
+  * $linkedclone = "awx"
+  * $linkedvm = New-VM -LinkedClone -Name $linkedclone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+
 
 
