@@ -112,6 +112,8 @@ Connecting to the server
 
 Creating a linked clone
 
+<img width="825" alt="Screen Shot 2023-03-18 at 10 00 32 PM" src="https://user-images.githubusercontent.com/71235453/226149594-e2ad323e-9c73-45e9-9feb-d5ee0ecd73b1.png">
+
 * Assign Variables
   * $vm = Get-VM -Name dc1
   * $snapshot = Get-Snapshot -VM $vm -Name "Base"
@@ -125,7 +127,6 @@ Creating a linked clone
 Final Result:
 
 ![image](https://user-images.githubusercontent.com/71235453/226149570-6f119d3c-65da-4080-a66c-b46658a47e1d.png)
-
 
 
 
