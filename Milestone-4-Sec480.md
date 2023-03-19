@@ -145,3 +145,11 @@ Create the VM on your ESXi host box (https://192.168.7.38). Make sure the Compat
 
 ![image](https://user-images.githubusercontent.com/71235453/226150801-ceefeb40-8165-4839-ad04-37783000d32d.png)
 
+* Custom Settings
+  * CPU: 2
+  * Memory: 2 GB
+  * Hard disk: 20 GB
+  * Disk provisioning: Thin provisioned
+  * Network Adapter 1: VM Netowrk
+  * CD/DVD Drive: Datastore ISO file
+    * You will be brought back to the isos file, select datastore1-super21, click isos, look for the xubuntu-live-server iso, then click select
