@@ -5,3 +5,5 @@ Here you will find a list of labs and assignments, as well as reflections on the
 [Project 1](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Project-1-SEC440)
 
 [Project 2](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/SEC440-Project-2)
+
+[AWS](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/AWS-Lab)
