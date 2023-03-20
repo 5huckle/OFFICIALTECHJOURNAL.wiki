@@ -24,3 +24,5 @@ Note, a full clone should be made from the "Base Snapshot" (which implies you cr
 ## Optional Features
 * set the new vm's network adapters to a network of your choice.
 * power the vm on 
+
+My notes for this milestone are all uploaded via github desktop to the code section of my tech journal. 
