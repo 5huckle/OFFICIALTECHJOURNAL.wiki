@@ -4,6 +4,10 @@ The purpose of this milestone is going to be creating a powershell module that i
 
 I followed [this](https://docs.google.com/document/d/1avQsHJE68A-znwjsP7YhQ_WI_Q9WXnDYJt_2qUdjw8g/edit) guide for downloading and setting up a license key.
 
+[Powershell Code](https://github.com/5huckle/OFFICIALTECHJOURNAL/tree/main/modules/480-utils)
+
+[Deliverable Video](https://drive.google.com/file/d/1BvqMkLRW9tQ4drqdUzupzhNJrO3A_PqB/view?usp=sharing)
+
 Requirements for Milestone 5
 
 ## license vcenter and vsphere/esxi using these [instructions](https://docs.google.com/document/d/1avQsHJE68A-znwjsP7YhQ_WI_Q9WXnDYJt_2qUdjw8g/edit?usp=sharing)
