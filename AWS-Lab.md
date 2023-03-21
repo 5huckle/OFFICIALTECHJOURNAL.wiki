@@ -91,11 +91,17 @@ For this Lab - Continue to use the AWS Console from AWS Educate Learner Lab
 
 2. From the console dashboard, choose Launch Instance.
 
+> ![image](https://user-images.githubusercontent.com/71235453/226668385-e231817f-5a74-43bc-8246-6467e1fbf8d7.png)
+
 3. The Choose an Amazon Machine Image (AMI) page displays a list of basic configurations, called Amazon Machine Images (AMIs), that serve as templates for your instance. Select an HVM version of Amazon Linux 2. Notice that these AMIs are marked "Free tier eligible."
+
+![image](https://user-images.githubusercontent.com/71235453/226668815-cbf8605f-57ce-4169-912d-b66e429daada.png)
 
 4. On the Choose an Instance Type page, you can select the hardware configuration of your instance. Select the t2.micro instance type, which is selected by default. The t2.micro instance type is eligible for the free tier. In Regions where t2.micro is unavailable, you can use a t3.micro instance under the free tier. For more information, see [AWS Free TierLinks to an external site.](https://aws.amazon.com/free/).
 
-5. Choose Review and Launch to let the wizard complete the other configuration settings for you.
+![image](https://user-images.githubusercontent.com/71235453/226669498-a88401d5-d65d-43ca-a946-d87bb9b90325.png)
+
+5. Choose Review and Launch to let the wizard complete the other configuration settings for you. (Note: There was no wizard when I went through set up, so review your own work before launching the instance)
 
 6. On the Review Instance Launch page, under Security Groups, you'll see that the wizard created and selected a security group for you. You can use this security group, or alternatively you can select the security group that you created when getting set up using the following steps:
 
@@ -108,6 +114,8 @@ For this Lab - Continue to use the AWS Console from AWS Educate Learner Lab
 7. On the Review Instance Launch page, choose Launch.
 
 8. When prompted for a key pair, select Choose an existing key pair, then select the key pair that you created when getting set up.
+
+![image](https://user-images.githubusercontent.com/71235453/226669540-8ad73a4b-e62e-4d6e-b9ea-993755b8c086.png)
 
 **Warning
 Don't select Proceed without a key pair. If you launch your instance without a key pair, then you can't connect to it.
