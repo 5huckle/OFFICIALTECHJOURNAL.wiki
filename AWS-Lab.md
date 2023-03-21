@@ -53,19 +53,21 @@ Continue working in the Amazon EC2 console
 
 2. In the navigation pane, choose Security Groups > Choose Create security group.
 
+![image](https://user-images.githubusercontent.com/71235453/226655384-01e31b61-1719-4b83-ad59-64f04d198014.png)
+
 3. In the Basic details section, do the following:
 
-  -  Enter a name for the new security group and a description. Use a name that is easy for you to remember, such as your user name, followed by _SG_, plus the Region name. For example, me_SG_uswest2.
+   1.  Enter a name for the new security group and a description. Use a name that is easy for you to remember, such as your user name, followed by _SG_, plus the Region name. For example, me_SG_uswest2.
 
-  - In the VPC list, select your default VPC for the Region.
+   2. In the VPC list, select your default VPC for the Region.
 
-  - In the Inbound rules section, create the following rules (choose Add rule for each new rule):
+4. In the Inbound rules section, create the following rules (choose Add rule for each new rule):
 
-  - Choose HTTP from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
+   1. Choose HTTP from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
 
-  - Choose HTTPS from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
+   2. Choose HTTPS from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
 
-  - Choose SSH from the Type list. In the Source box choose Anywhere or you can restrict it to your local IP or network.
+   3. Choose SSH from the Type list. In the Source box choose Anywhere or you can restrict it to your local IP or network.
 
 Choose Create security group.
 
