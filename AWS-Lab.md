@@ -166,3 +166,6 @@ Amazon EC2 shuts down and terminates your instance. After your instance is termi
 Submit: Screenshot showing instance terminated in EC2 console
 
 ![image](https://user-images.githubusercontent.com/71235453/226682643-bb39c04e-95dc-446e-b425-17f91fb5203c.png)
+
+![image](https://user-images.githubusercontent.com/71235453/226682759-183e35cb-ef39-447f-9608-9e6982abc91e.png)
+
