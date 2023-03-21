@@ -14,19 +14,21 @@ You can create new key pairs using the Amazon EC2 console. Key pairs are associa
 
 2. In the navigation pane, choose Key Pairs > Create key pair.
 
-For Name, enter a descriptive name for the key pair. Amazon EC2 associates the public key with the name that you specify as the key name. A key name can include up to 255 ASCII characters. It can’t include leading or trailing spaces.
+> ![image](https://user-images.githubusercontent.com/71235453/226644331-9d846132-f642-403b-a4ec-003f5ce2b785.png)
 
-For File format, choose the format in which to save the private key. To save the private key in a format that can be used with OpenSSH, choose pem. To save the private key in a format that can be used with PuTTY, choose ppk.
+3. For Name, enter a descriptive name for the key pair. Amazon EC2 associates the public key with the name that you specify as the key name. A key name can include up to 255 ASCII characters. It can’t include leading or trailing spaces.
 
-Choose Create key pair.
+4. For File format, choose the format in which to save the private key. To save the private key in a format that can be used with OpenSSH, choose pem. To save the private key in a format that can be used with PuTTY, choose ppk.
 
-The private key file is automatically downloaded by your browser. The base file name is the name you specified as the name of your key pair, and the file name extension is determined by the file format you chose.
+5. Choose Create key pair.
 
-Save the private key file in a safe place.
+> The private key file is automatically downloaded by your browser. The base file name is the name you specified as the name of your key pair, and the file name extension is determined by the file format you chose.
 
-Important: This is the only chance for you to save the private key file.
+> Save the private key file in a safe place.
+
+> **Important: This is the only chance for you to save the private key file.**
 Please - this is important!  Save your key to somewhere you can access it.  Having a copy on Google Drive is good for the labs (although not in a production setting)
 If you will use an SSH client on a macOS or Linux computer to connect to your Linux instance, use the following command to set the permissions of your private key file so that only you can read it.
 
-chmod 400 my-key-pair.pem
-If you do not set these permissions, then you cannot connect to your instance using this key pair. For more information, see [Error: Unprotected private key fileLinks to an external site.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key).
+6. chmod 400 my-key-pair.pem
+If you do not set these permissions, then you cannot connect to your instance using this key pair. For more information, see [Error: Unprotected private key file](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key).
