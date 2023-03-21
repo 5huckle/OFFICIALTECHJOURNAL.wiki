@@ -39,7 +39,7 @@ If you do not set these permissions, then you cannot connect to your instance us
 
 ***
 
-Step 2. Create a security group
+## Step 2. Create a security group
 
 Security groups act as a firewall for associated instances (think host-based firewall), controlling both inbound and outbound traffic at the instance level. You must add rules to a security group that enable you to connect to your instance using SSH. You can also add rules that allow inbound and outbound HTTP and HTTPS access from anywhere.
 
@@ -77,3 +77,46 @@ Submission: Screenshot showing security group created
 
 ![image](https://user-images.githubusercontent.com/71235453/226658159-dc5e12ff-8ea6-4a6c-aba1-25d350384fc9.png)
 
+## Step 3: Launch an instance
+You can launch a Linux instance using the AWS Management Console as described in the following procedure.
+
+This tutorial is intended to help you launch your first instance quickly, so it doesn't cover all possible options. 
+
+For this Lab - Continue to use the AWS Console from AWS Educate Learner Lab
+
+To launch an instance
+
+Open the Learner Lab Amazon EC2 console from your AWS Educate Learner Lab Canvas Course - and going to Services - EC2 
+
+From the console dashboard, choose Launch Instance.
+
+The Choose an Amazon Machine Image (AMI) page displays a list of basic configurations, called Amazon Machine Images (AMIs), that serve as templates for your instance. Select an HVM version of Amazon Linux 2. Notice that these AMIs are marked "Free tier eligible."
+
+On the Choose an Instance Type page, you can select the hardware configuration of your instance. Select the t2.micro instance type, which is selected by default. The t2.micro instance type is eligible for the free tier. In Regions where t2.micro is unavailable, you can use a t3.micro instance under the free tier. For more information, see [AWS Free TierLinks to an external site.](https://aws.amazon.com/free/).
+
+Choose Review and Launch to let the wizard complete the other configuration settings for you.
+
+On the Review Instance Launch page, under Security Groups, you'll see that the wizard created and selected a security group for you. You can use this security group, or alternatively you can select the security group that you created when getting set up using the following steps:
+
+Choose Edit security groups.
+
+On the Configure Security Group page, ensure that Select an existing security group is selected.
+
+Select your security group from the list of existing security groups, and then choose Review and Launch.
+
+On the Review Instance Launch page, choose Launch.
+
+When prompted for a key pair, select Choose an existing key pair, then select the key pair that you created when getting set up.
+
+Warning
+Don't select Proceed without a key pair. If you launch your instance without a key pair, then you can't connect to it.
+
+When you are ready, select the acknowledgement check box, and then choose Launch Instances.
+
+A confirmation page lets you know that your instance is launching. Choose View Instances to close the confirmation page and return to the console.
+
+On the Instances screen, you can view the status of the launch. It takes a short time for an instance to launch. When you launch an instance, its initial state is pending. After the instance starts, its state changes to running and it receives a public DNS name. (If the Public DNS (IPv4) column is hidden, choose Show/Hide Columns (the gear-shaped icon) in the top right corner of the page and then select Public DNS (IPv4).)
+
+It can take a few minutes for the instance to be ready so that you can connect to it. Check that your instance has passed its status checks; you can view this information in the Status Checks column.
+
+Submit Screenshot: Showing instance running in EC2 Console
