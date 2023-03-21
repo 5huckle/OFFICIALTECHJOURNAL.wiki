@@ -69,6 +69,11 @@ Continue working in the Amazon EC2 console
 
    3. Choose SSH from the Type list. In the Source box choose Anywhere or you can restrict it to your local IP or network.
 
+![image](https://user-images.githubusercontent.com/71235453/226658003-a5e54dbf-2ee8-4ef6-9200-2248f60039d9.png)
+
 Choose Create security group.
 
 Submission: Screenshot showing security group created
+
+![image](https://user-images.githubusercontent.com/71235453/226658159-dc5e12ff-8ea6-4a6c-aba1-25d350384fc9.png)
+
