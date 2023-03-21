@@ -99,8 +99,6 @@ For this Lab - Continue to use the AWS Console from AWS Educate Learner Lab
 
 4. On the Choose an Instance Type page, you can select the hardware configuration of your instance. Select the t2.micro instance type, which is selected by default. The t2.micro instance type is eligible for the free tier. In Regions where t2.micro is unavailable, you can use a t3.micro instance under the free tier. For more information, see [AWS Free TierLinks to an external site.](https://aws.amazon.com/free/).
 
-![image](https://user-images.githubusercontent.com/71235453/226669498-a88401d5-d65d-43ca-a946-d87bb9b90325.png)
-
 5. Choose Review and Launch to let the wizard complete the other configuration settings for you. (Note: There was no wizard when I went through set up, so review your own work before launching the instance)
 
 6. On the Review Instance Launch page, under Security Groups, you'll see that the wizard created and selected a security group for you. You can use this security group, or alternatively you can select the security group that you created when getting set up using the following steps:
