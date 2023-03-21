@@ -34,3 +34,5 @@ If you will use an SSH client on a macOS or Linux computer to connect to your Li
 
 6. chmod 400 my-key-pair.pem
 If you do not set these permissions, then you cannot connect to your instance using this key pair. For more information, see [Error: Unprotected private key file](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key).
+
+![image](https://user-images.githubusercontent.com/71235453/226653703-e3c42775-5f22-4ce4-8a24-25e7bc5d99e2.png)
