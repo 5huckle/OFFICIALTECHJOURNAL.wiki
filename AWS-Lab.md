@@ -14,7 +14,8 @@ You can create new key pairs using the Amazon EC2 console. Key pairs are associa
 
 2. In the navigation pane, choose Key Pairs > Create key pair.
 
-> ![image](https://user-images.githubusercontent.com/71235453/226644331-9d846132-f642-403b-a4ec-003f5ce2b785.png)
+> ![image](https://user-images.githubusercontent.com/71235453/226648278-c2baa055-0dee-48d6-8a22-d4b8cd8c6b51.png)
+> ![image](https://user-images.githubusercontent.com/71235453/226648451-1e3746d3-81db-4711-a4e0-a7247670ca2c.png)
 
 3. For Name, enter a descriptive name for the key pair. Amazon EC2 associates the public key with the name that you specify as the key name. A key name can include up to 255 ASCII characters. It can’t include leading or trailing spaces.
 
