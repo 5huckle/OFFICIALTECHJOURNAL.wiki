@@ -141,6 +141,9 @@ Note:
 if using PUTTY, you may need to convert your .pem file to a .ppk file - you can do this with puttygen.exe
 Also, OpenSSH can (and may already) be installed in Windows 10 - so you can try the ssh command with the .pem file from a powershell terminal
 Submit: Screenshot showing successful connection
+
+> ![image](https://user-images.githubusercontent.com/71235453/226680666-900048d9-c3ab-48cd-8e4d-ee58139c0b72.png)
+
 ***
 ## Step 5: Clean up your instance
 After you've finished with the instance that you created for this tutorial, you should clean up by terminating the instance. 
@@ -161,3 +164,5 @@ Choose Yes, Terminate when prompted for confirmation.
 Amazon EC2 shuts down and terminates your instance. After your instance is terminated, it remains visible on the console for a short while, and then the entry is deleted.
 
 Submit: Screenshot showing instance terminated in EC2 console
+
+![image](https://user-images.githubusercontent.com/71235453/226682643-bb39c04e-95dc-446e-b425-17f91fb5203c.png)
