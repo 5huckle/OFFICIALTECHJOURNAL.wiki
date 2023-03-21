@@ -126,6 +126,9 @@ When you are ready, select the acknowledgement check box, and then choose Launch
 11. It can take a few minutes for the instance to be ready so that you can connect to it. Check that your instance has passed its status checks; you can view this information in the Status Checks column.
 
 Submit Screenshot: Showing instance running in EC2 Console
+
+![image](https://user-images.githubusercontent.com/71235453/226670843-71aaece2-d0c3-41f1-b2ef-a3c8094cef80.png)
+
 ***
 ## Step 4: Connect to your instance
 There are several ways to connect to your Linux instance. For more information, see [Connect to your Linux instanceLinks to an external site.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html).
