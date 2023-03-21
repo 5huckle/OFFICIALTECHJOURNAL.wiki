@@ -36,3 +36,40 @@ If you will use an SSH client on a macOS or Linux computer to connect to your Li
 If you do not set these permissions, then you cannot connect to your instance using this key pair. For more information, see [Error: Unprotected private key file](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key).
 
 ![image](https://user-images.githubusercontent.com/71235453/226653703-e3c42775-5f22-4ce4-8a24-25e7bc5d99e2.png)
+
+***
+
+Step 2. Create a security group
+
+Security groups act as a firewall for associated instances (think host-based firewall), controlling both inbound and outbound traffic at the instance level. You must add rules to a security group that enable you to connect to your instance using SSH. You can also add rules that allow inbound and outbound HTTP and HTTPS access from anywhere.
+
+Note that if you plan to launch instances in multiple Regions, you'll need to create a security group in each Region. For more information about Regions, see [Regions and ZonesLinks to an external site.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html). We will use one Region so make sure that your security group is in the same region as your key pair.
+
+
+To create a security group with least privilege
+
+Continue working in the Amazon EC2 console 
+
+From the upper right navigation bar, make sure that the US-East 1 (N. Virgina) Region is selected. Security groups are specific to a Region, so you should select the same Region in which you created your key pair.
+
+In the navigation pane, choose Security Groups.
+
+Choose Create security group.
+
+In the Basic details section, do the following:
+
+Enter a name for the new security group and a description. Use a name that is easy for you to remember, such as your user name, followed by _SG_, plus the Region name. For example, me_SG_uswest2.
+
+In the VPC list, select your default VPC for the Region.
+
+In the Inbound rules section, create the following rules (choose Add rule for each new rule):
+
+Choose HTTP from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
+
+Choose HTTPS from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
+
+Choose SSH from the Type list. In the Source box choose Anywhere or you can restrict it to your local IP or network.
+
+Choose Create security group.
+
+Submission: Screenshot showing security group created
