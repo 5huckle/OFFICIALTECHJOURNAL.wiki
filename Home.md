@@ -1,4 +1,4 @@
-Welcome to the OFFICIALTECHJOURNAL wiki!
+Welcome to the OFFICIALTECHJOURNAL wiki! Here you will find a list of classes, each with their own unique journals associated. 
 
 ## Tech Journals
 
