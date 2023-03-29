@@ -2,3 +2,19 @@
 
 The intersection between Virtual Machine Automation and Physical Networking is interesting.  How do you provision a system that is meant to be on another network?  We will use a combination of PowerCLI to control the network the virtual machines are on and Ansible to adjust the actual virtual machine OS settings.  Automating the vyos router is not an easy task to start with but it is the logical one before we configure the Blue network
 
+# 6.1 BlueX Networking
+
+* Requirements
+  * Extend 480-utils.psm1 to 
+    * Add a new function (e.g. called New-Network) that creates a Virtual Switch and Portgroup
+      * Tips on helpful PowerCLI commands
+        * New-Virtual-Switch
+        * New- VirtualPortGroup
+        * Get-VirtualSwitch…
+    * Add a new function (e.g. called Get-IP) to get the IP, vm name and MAC address from the first interface of a named VM.
+      * Tips on helpful PowerCLI commands
+        * Get-NetworkAdapter can be used for mac address
+        * vm_object.guest.ipaddress can be used to pull ip
+        * May need to append [0] if multiple adapters and IP
+
+
