@@ -9,3 +9,5 @@
 [Milestone 4](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Milestone-4-Sec480)
 
 [Milestone 5](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Milestone-5)
+
+[Milestone 6 - BlueNetwork](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Milestone-6---BlueNetwork)
