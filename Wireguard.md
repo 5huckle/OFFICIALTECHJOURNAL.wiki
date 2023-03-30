@@ -110,12 +110,6 @@ aws:
 xubuntu-lan:
 ![image](https://user-images.githubusercontent.com/71235453/228724336-66b05147-f95f-4547-a712-58a98d93c1b8.png)
 
-**DELIVERABLE:**
-
-Screenshot showing successful connectivity via wireguard address from AWS to xubuntu-lan:
-
-![image](https://user-images.githubusercontent.com/71235453/228725967-bf70982f-7507-48c4-9847-05ef145221fd.png)
-
 ***
 
 ## Part Three: Configure Apache on AWS-Ubuntu
@@ -126,10 +120,17 @@ Install and configure apache on AWS-Ubuntu and have it listen on port 8080
 3. Update apache config to listen on port 8080 instead of 80 (tip /etc/apache2/ports.conf)
 4. Start the apache2 service and make sure you can access the page locally (e.g. with curl)
 
+**DELIVERABLE:**
+
+Screenshot showing successful connectivity via wireguard address from AWS to xubuntu-lan:
+
+![image](https://user-images.githubusercontent.com/71235453/228725967-bf70982f-7507-48c4-9847-05ef145221fd.png)
+
 ***
 
 ## Part Four: 
 
+On AWS, edit wg0.conf to include another
 
 **DELIVERABLE:**
 
