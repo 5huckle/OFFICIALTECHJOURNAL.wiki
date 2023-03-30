@@ -126,5 +126,14 @@ Install and configure apache on AWS-Ubuntu and have it listen on port 8080
 3. Update apache config to listen on port 8080 instead of 80 (tip /etc/apache2/ports.conf)
 4. Start the apache2 service and make sure you can access the page locally (e.g. with curl)
 
+***
 
+## Part Four: 
+
+
+**DELIVERABLE:**
+
+Successful curl from aws to internal webserver:
+
+![image](https://user-images.githubusercontent.com/71235453/228730087-0422b005-00ae-4aa4-a57c-2681e56ac059.png)
 
