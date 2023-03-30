@@ -58,5 +58,11 @@ On Xubuntu-LAN
 
 
 ```
-
+ip link add dev wg0 type wireguard
+ip address add dev wg0 10.0.101.1/24
+wg set wg0 private-key private.key
+wg set wg0 listen-port 51900
+ip link set wg0 up
+wg
+ip a
 ```
