@@ -17,11 +17,13 @@ Access the AWS Academy Learner Lab Console
 
 Launch a Ubuntu 22.04 Free-Tier Instance
 
+![image](https://user-images.githubusercontent.com/71235453/228709130-fb6da480-bb88-4e78-bb3e-cde4f831d0e1.png)
+
 Create a new instance with the default parameters
 
 Record the Parameters:
-* security group: launch-wizard-2
+* security group: launch-wizard-1
 * vpc: vpc-0e6c4199ed8dbdbe2
 * subnet: [subnet-053df813ec9eaeaff](https://us-east-1.console.aws.amazon.com/vpc/home?region=us-east-1#subnets:subnetId=subnet-053df813ec9eaeaff)
-* ipv4 DNS: ec2-18-212-177-201.compute-1.amazonaws.com
+* ipv4 DNS: ec2-3-83-89-84.compute-1.amazonaws.com
 
