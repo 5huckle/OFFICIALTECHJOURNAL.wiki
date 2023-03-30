@@ -19,7 +19,9 @@ Launch a Ubuntu 22.04 Free-Tier Instance
 
 Create a new instance with the default parameters
 
+Record the Parameters:
 * security group: launch-wizard-2
 * vpc: vpc-0e6c4199ed8dbdbe2
 * subnet: [subnet-053df813ec9eaeaff](https://us-east-1.console.aws.amazon.com/vpc/home?region=us-east-1#subnets:subnetId=subnet-053df813ec9eaeaff)
 * ipv4 DNS: ec2-18-212-177-201.compute-1.amazonaws.com
+
