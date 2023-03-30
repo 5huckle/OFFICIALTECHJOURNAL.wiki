@@ -130,12 +130,30 @@ Screenshot showing successful connectivity via wireguard address from AWS to xub
 
 ## Part Four: 
 
-On AWS, edit wg0.conf to include another
+On AWS, edit wg0.conf to include another (don’t remove the 10.0.101.2/32) allowed IP network (either 10.0.6.0/24  or 10.0.5.0/24 - depending on where the SEC-440 net web server is located). In this case, we will be allowing 10.0.6.0/24.
+
+on xubuntu-lan and aws-ubunti you need to  create “post up” and “post  down” rules in your wg0.conf
+
+These are iptables rules that allow the server to forward packets with Postrouting NAT (basically NAT’ing for the internal network.  
+
+Something like the following should go into the wg0.conf file in the Interface section - but make sure that the correct interface is named as the postrouting outbound interface (-o in the POSTROUTING command)
+
+```
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o eth0/ens160 -j MASQUERADE 
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o eth0/ens160 -j MASQUERADE 
+```
+
+Afterwards, type
+
+```
+sysctl -w net.ipv4.ip_forward=1 
+sysctl -p
+```
+
+Make sure that all the network adapters are correct and everything is spelled correctly.
 
 **DELIVERABLE:**
 
 Successful curl from aws to internal webserver:
 
 ![image](https://user-images.githubusercontent.com/71235453/228730087-0422b005-00ae-4aa4-a57c-2681e56ac059.png)
-
-on aws, edit wg0.conf to include another (don’t remove the 10.0.101.2/32)  allowed IP network (either 10.0.6.0/24  or 10.0.5.0/24 - depending on where the SEC-440 net web server is located)
