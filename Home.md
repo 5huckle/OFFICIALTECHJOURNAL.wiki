@@ -4,7 +4,7 @@ Welcome to the OFFICIALTECHJOURNAL wiki! Here you will find a list of classes, e
 
 ## NET
 
-[Net-330](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/NET-330)
+### [Net-330](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/NET-330)
 ***
 ## SEC
 
@@ -22,5 +22,5 @@ Welcome to the OFFICIALTECHJOURNAL wiki! Here you will find a list of classes, e
 ***
 ## Useful Pages
 
-[Github](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Github)
+### [Github](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Github)
 
