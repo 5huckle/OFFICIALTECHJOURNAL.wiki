@@ -4,7 +4,7 @@ For this first lab,  plan to research Wireguard VPN and install it on peer syste
 
 ## Part One: AWS Ubuntu Peer
 
-Download your private key from [AWS Lab](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/aws)
+Download your private key from [AWS Lab](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/AWS-Lab)
 
 Access the AWS Academy Learner Lab Console 
 
