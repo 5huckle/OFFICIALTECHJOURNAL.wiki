@@ -56,6 +56,13 @@ On AWS Ubuntu
 On Xubuntu-LAN
 * Almost identical config except set ip to 10.0.101.2/24
 
+```
+sudo -i
+cd /etc/wireguard
+wg genkey | tee private.key
+sudo chmod go= private.key
+sudo cat private.key | wg pubkey | tee public.key
+```
 
 ```
 ip link add dev wg0 type wireguard
