@@ -110,3 +110,9 @@ aws:
 xubuntu-lan:
 ![image](https://user-images.githubusercontent.com/71235453/228724336-66b05147-f95f-4547-a712-58a98d93c1b8.png)
 
+**DELIVERABLE:**
+
+Screenshot showing successful connectivity via wireguard address from AWS to xubuntu-lan:
+
+![image](https://user-images.githubusercontent.com/71235453/228725967-bf70982f-7507-48c4-9847-05ef145221fd.png)
+
