@@ -6,7 +6,7 @@ For this first lab,  plan to research Wireguard VPN and install it on peer syste
 
 Download your private key from [AWS Lab](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/AWS-Lab)
 
-
+> chmod 400 privatekey.txt # Yes it can be a .txt file
 
 ![image](https://user-images.githubusercontent.com/71235453/228705069-1f8d5f16-7eb8-41b5-b0d9-b3b0fb3a298d.png)
 
@@ -27,3 +27,6 @@ Record the Parameters:
 * subnet: [subnet-053df813ec9eaeaff](https://us-east-1.console.aws.amazon.com/vpc/home?region=us-east-1#subnets:subnetId=subnet-053df813ec9eaeaff)
 * ipv4 DNS: ec2-3-83-89-84.compute-1.amazonaws.com
 
+![image](https://user-images.githubusercontent.com/71235453/228713525-d2dbf72d-8652-496b-8aae-4182caaaa1ca.png)
+
+I changed the name of the file from notakey.pem to nothing.txt as the previous name was giving me errors. 
