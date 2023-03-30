@@ -30,3 +30,15 @@ Record the Parameters:
 ![image](https://user-images.githubusercontent.com/71235453/228713525-d2dbf72d-8652-496b-8aae-4182caaaa1ca.png)
 
 I changed the name of the file from notakey.pem to nothing.txt as the previous name was giving me errors. 
+
+***
+
+## Part Two: Wireguard VPN Installation and Configuration
+
+Install wireguard on **both** aws ubuntu-peer and xubunutu-lan
+
+> sudo apt-get update
+> sudo apt-get install wireguard
+
+
+
