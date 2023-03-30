@@ -40,5 +40,14 @@ Install wireguard on **both** aws ubuntu-peer and xubunutu-lan
 > sudo apt-get update
 > sudo apt-get install wireguard
 
+On AWS Ubuntu
+* Add wg0 interface using ip link with type “wireguard”
+* Set the wg0 ip address to 10.0.101.1/24 (ip addr command)
+* Use “wg set” to specify the private key file
+* Use “wg set” to specify the listening port as 51900
+* “Ip link” can be used to bring up wg0 
+
+On Xubuntu-LAN
+* Almost identical config except set ip to 10.0.101.2/24
 
 
