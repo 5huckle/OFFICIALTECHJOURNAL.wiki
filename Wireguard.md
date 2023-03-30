@@ -6,13 +6,20 @@ For this first lab,  plan to research Wireguard VPN and install it on peer syste
 
 Download your private key from [AWS Lab](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/AWS-Lab)
 
+
+
+![image](https://user-images.githubusercontent.com/71235453/228705069-1f8d5f16-7eb8-41b5-b0d9-b3b0fb3a298d.png)
+
+
+***
+
 Access the AWS Academy Learner Lab Console 
 
 Launch a Ubuntu 22.04 Free-Tier Instance
 
 Create a new instance with the default parameters
 
-* security group: 
+* security group: launch-wizard-2
 * vpc: vpc-0e6c4199ed8dbdbe2
-* subnet: 
-* ipv4 DNS: 
+* subnet: [subnet-053df813ec9eaeaff](https://us-east-1.console.aws.amazon.com/vpc/home?region=us-east-1#subnets:subnetId=subnet-053df813ec9eaeaff)
+* ipv4 DNS: ec2-18-212-177-201.compute-1.amazonaws.com
