@@ -104,3 +104,9 @@ This will take the current wireguard config for wg0 and save it as a config file
 
 NOTE: Address is not saved using showconf. Edit both wg0.conf to add Address such that wg0.conf looks like this 
 
+aws:
+![image](https://user-images.githubusercontent.com/71235453/228724196-5d07d062-fd88-454a-914f-09590cbe5ca5.png)
+
+xubuntu-lan:
+![image](https://user-images.githubusercontent.com/71235453/228724336-66b05147-f95f-4547-a712-58a98d93c1b8.png)
+
