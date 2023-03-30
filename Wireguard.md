@@ -74,4 +74,21 @@ wg
 ip a
 ```
 
+Configure xubuntu-lan as a peer on aws-ubuntu-peer 
+copy text of public xubuntu-lan public key (example pubkey below)
+on aws paste the key in. 
+wg set wg0 peer CHOgWp7S4aBVvdk/8pYac9nfTYqvjWTVJLnupOHaulM= allowed-ips 10.0.101.2/32 endpoint 10.0.5.6:51900 
+Configure aws-ubuntu-peer as a peer on xubuntu-lan 
+copy text of aws wireguard public key 
+on xubuntu-lan do the same (example pubkey below)
+wg set wg0 peer tBsGnPUqj7LaB9xZBrJ4905I6Rj0qioINpUagBW0418= allowed-ips 10.0.101.1/32 endpoint ec2-3-88-197-168.compute-1.amazonaws.com:51900 
+Inbound Rules on AWS 
+Edit the security group you assigned to your ubuntu instance
+Add Custom Inbound UDP rule to allow port 51900
+Add ICMP Inbound Rule to allow (if it doesn’t exist already)
+
+Save Configurations on aws and xubuntu-lan 
+wg showconf wg0 | tee /etc/wireguard/wg0.conf
+This will take the current wireguard config for wg0 and save it as a config file
+NOTE Address is not saved using showconf. Edit both wg0.conf to add Address such that wg0.conf looks like this 
 
