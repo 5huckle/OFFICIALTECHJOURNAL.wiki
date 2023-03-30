@@ -40,6 +40,8 @@ Install wireguard on **both** aws ubuntu-peer and xubunutu-lan
 > sudo apt-get update
 > sudo apt-get install wireguard
 
+I used (this)[https://www.digitalocean.com/community/tutorials/how-to-set-up-wireguard-on-ubuntu-20-04] guide to set up wireguard on ubuntu and AWS
+
 On AWS Ubuntu
 * Add wg0 interface using ip link with type “wireguard”
 * Set the wg0 ip address to 10.0.101.1/24 (ip addr command)
