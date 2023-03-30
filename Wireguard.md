@@ -138,3 +138,4 @@ Successful curl from aws to internal webserver:
 
 ![image](https://user-images.githubusercontent.com/71235453/228730087-0422b005-00ae-4aa4-a57c-2681e56ac059.png)
 
+on aws, edit wg0.conf to include another (don’t remove the 10.0.101.2/32)  allowed IP network (either 10.0.6.0/24  or 10.0.5.0/24 - depending on where the SEC-440 net web server is located)
