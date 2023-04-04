@@ -25,6 +25,13 @@ Steps:
 
 After creating the application, you will need to generate a private key. Github should link you to this immediately after creation.
 
+Next, on xubuntu-wan we install some python packages
+```
+apt install python3-pip build-essential libffi-dev python3-dev python3-setuptools libssl-dev
+apt install python3.10-venv
+pip3 install virtualenvwrapper
+```
+
 ***
 
 ## Troubleshooting
