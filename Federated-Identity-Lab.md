@@ -18,7 +18,12 @@ Steps:
 * Settings > Developer Settings > New OAuth App. Doing this will generate the following information:
   * A client ID (this is public)
   * client Secret (guard this like a private key)
-* You will need to specify the Home Page and the Callback URL of your application
+* You will need to specify some things for your application
+  * Github App Name: OAuth-Test-SEC-440
   * Homepage: https://127.0.0.1:5000
-  * Homepage: https://127.0.0.1:5000/callback
+  * Callback: https://127.0.0.1:5000/callback
+
+After creating the application, you will need to generate a private key. Github should link you to this immediately after creation.
+
+
 
