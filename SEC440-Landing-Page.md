@@ -9,3 +9,5 @@ Here you will find a list of labs and assignments, as well as reflections on the
 [AWS](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/AWS-Lab)
 
 [Wireguard](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Wireguard)
+
+[Federated Identity Lab](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Federated-Identity-Lab)
