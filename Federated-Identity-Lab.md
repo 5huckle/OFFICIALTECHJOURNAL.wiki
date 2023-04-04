@@ -13,8 +13,6 @@ Overview of Steps for the Lab
 
 ## Step One: Create OAuth Test App in Github
 
-Steps:
-
 * Settings > Developer Settings > New OAuth App. Doing this will generate the following information:
   * A client ID (this is public)
   * client Secret (guard this like a private key)
@@ -25,12 +23,20 @@ Steps:
 
 After creating the application, you will need to generate a private key. Github should link you to this immediately after creation.
 
-Next, on xubuntu-wan we install some python packages
+## Step Two: Test Environment Setup
+
+Goal: Create a Flask web app to run under python3's “venv” module
+
+The web app source [code](https://requests-oauthlib.readthedocs.io/en/latest/examples/real_world_example.html#real-example) works, but you are going to need to adjust it so that sensitive data is not mixed with your source code and that the application runs over tls (self signed is just fine).  See the demo for specific guidance.
+
+On xubuntu-wan we install some python packages
 ```
 apt install python3-pip build-essential libffi-dev python3-dev python3-setuptools libssl-dev
 apt install python3.10-venv
 pip3 install virtualenvwrapper
 ```
+
+
 
 ***
 
