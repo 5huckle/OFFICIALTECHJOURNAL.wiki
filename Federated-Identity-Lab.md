@@ -25,5 +25,9 @@ Steps:
 
 After creating the application, you will need to generate a private key. Github should link you to this immediately after creation.
 
+***
 
+## Troubleshooting
+
+I was having an issue where I could not apt-get or apt install anything on xubuntu-wan, despite having full internet connectivity.
 
