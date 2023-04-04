@@ -18,3 +18,7 @@ Steps:
 * Settings > Developer Settings > New OAuth App. Doing this will generate the following information:
   * A client ID (this is public)
   * client Secret (guard this like a private key)
+* You will need to specify the Home Page and the Callback URL of your application
+  * Homepage: https://127.0.0.1:5000
+  * Homepage: https://127.0.0.1:5000/callback
+
