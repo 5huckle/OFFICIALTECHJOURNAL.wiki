@@ -31,3 +31,5 @@ After creating the application, you will need to generate a private key. Github 
 
 I was having an issue where I could not apt-get or apt install anything on xubuntu-wan, despite having full internet connectivity.
 
+The issue ended up being my default gateway. It was set to my Vyos VRRP address instead of the class gateway. Adjusting the default gateway from .110 to .2 fixed the issue.
+
