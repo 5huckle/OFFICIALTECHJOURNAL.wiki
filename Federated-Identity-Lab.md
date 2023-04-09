@@ -51,9 +51,14 @@ cd to OAuthLab
 Enter the following text into the file
 
 ```
-
+{
+    "client_id":"potato",
+    "client_secret":"carrot",
+    "authorization_base_url":"https://github.com/login/oauth/authorize",
+    "token_url":"https://github.com/login/oauth/access_token"
+}
 ```
-
+Replace 'Potato' and 'Carrot' with your client ID and client secret from the Github app
 
 
 ***
