@@ -36,6 +36,24 @@ apt install python3.10-venv
 pip3 install virtualenvwrapper
 ```
 
+Next, we need to create the directory structure that will allow our app to run.
+
+Steps:
+
+Creating the Flask App
+
+> mkdir OAuthLab
+
+cd to OAuthLab
+
+> sudo nano creds.json
+
+Enter the following text into the file
+
+```
+
+```
+
 
 
 ***
