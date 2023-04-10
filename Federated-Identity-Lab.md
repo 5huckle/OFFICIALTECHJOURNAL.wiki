@@ -113,6 +113,5 @@ The issue ended up being my default gateway. It was set to my Vyos VRRP address 
 ## Deliverables
 
 1. 
-
-![image](https://user-images.githubusercontent.com/71235453/230818801-a8d5d9a9-5146-4f4b-9cce-ae145e649110.png)
+![image](https://user-images.githubusercontent.com/71235453/230818934-6aa4306a-fc63-458e-89ef-8335d12ef030.png)
 
