@@ -68,7 +68,9 @@ Then, browse to [this](https://requests-oauthlib.readthedocs.io/en/latest/exampl
 
 You will need to edit the code to work in your favor.
 
-
+You want it to:
+* Import json
+  * fileObject
 
 
 ***
