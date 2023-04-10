@@ -16,5 +16,11 @@ The intersection between Virtual Machine Automation and Physical Networking is i
         * Get-NetworkAdapter can be used for mac address
         * vm_object.guest.ipaddress can be used to pull ip
         * May need to append [0] if multiple adapters and IP
+All of the code for this is linked in the Code section.
+
+***
+
+# Ansible
+
 
 
