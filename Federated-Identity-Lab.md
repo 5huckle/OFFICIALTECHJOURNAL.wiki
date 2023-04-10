@@ -113,5 +113,15 @@ The issue ended up being my default gateway. It was set to my Vyos VRRP address 
 ## Deliverables
 
 1. 
+
 ![image](https://user-images.githubusercontent.com/71235453/230818934-6aa4306a-fc63-458e-89ef-8335d12ef030.png)
+
+2. 
+
+![image](https://user-images.githubusercontent.com/71235453/230819196-ba6830da-fac5-4a31-bfac-209e53b6d417.png)
+
+3. I could not find any 'POST' logs despite many attempts. If I do find it, I will update this.
+
+4. 
+
 
