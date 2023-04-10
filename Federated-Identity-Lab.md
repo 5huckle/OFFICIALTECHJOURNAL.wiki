@@ -82,6 +82,8 @@ creds = json.loads(jsoncontent)
 
 client_id = creds['client_id']
 
+![image](https://user-images.githubusercontent.com/71235453/230817089-942471aa-3f01-495c-8369-59bd2ff2d8a9.png)
+
 * Change last block to use SSL instead of HTTP
 
 ```
@@ -93,8 +95,9 @@ if __name__ == "__main__":
     app.secret_key = os.urandom(24)
     # app.run(debug=True)
     app.run(ssl_context="adhoc")
-
 ```
+![image](https://user-images.githubusercontent.com/71235453/230817196-4160d388-f92a-4d4a-9433-0a282b2cb31f.png)
+
 
 ***
 
