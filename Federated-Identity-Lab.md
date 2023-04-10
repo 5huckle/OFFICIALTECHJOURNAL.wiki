@@ -107,3 +107,12 @@ I was having an issue where I could not apt-get or apt install anything on xubun
 
 The issue ended up being my default gateway. It was set to my Vyos VRRP address instead of the class gateway. Adjusting the default gateway from .110 to .2 fixed the issue.
 
+
+***
+
+## Deliverables
+
+1. 
+
+![image](https://user-images.githubusercontent.com/71235453/230818801-a8d5d9a9-5146-4f4b-9cce-ae145e649110.png)
+
