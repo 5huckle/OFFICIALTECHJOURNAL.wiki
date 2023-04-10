@@ -69,9 +69,32 @@ Then, browse to [this](https://requests-oauthlib.readthedocs.io/en/latest/exampl
 You will need to edit the code to work in your favor.
 
 You want it to:
-* Import json
-  * fileObject
 
+* Import json and have it read from creds.json
+
+```
+fileObject = open("creds.json", "r")
+jsoncontent = fileObject.read()
+creds = json.loads(jsoncontent) 
+```
+
+* Change variables to use variables from creds.json
+
+client_id = creds['client_id']
+
+* Change last block to use SSL instead of HTTP
+
+```
+if __name__ == "__main__":
+    # This allows us to use a plain HTTP callback
+    os.environ['OAUTHLIB_INSECURE_TRANSPORT'] = "1"
+
+
+    app.secret_key = os.urandom(24)
+    # app.run(debug=True)
+    app.run(ssl_context="adhoc")
+
+```
 
 ***
 
