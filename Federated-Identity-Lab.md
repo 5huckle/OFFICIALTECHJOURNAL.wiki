@@ -124,4 +124,8 @@ The issue ended up being my default gateway. It was set to my Vyos VRRP address 
 
 4. 
 
+![image](https://user-images.githubusercontent.com/71235453/230820633-72018e4e-4f87-482f-859d-b82bfca4fe0b.png)
+
+5. While I do have successful GET packets, I only have 4 packets that lead to two locations so I assume that this is not the intended information I am supposed to be retrieving. 
+
 
