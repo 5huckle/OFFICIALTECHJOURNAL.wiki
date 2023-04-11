@@ -98,6 +98,37 @@ if __name__ == "__main__":
 ```
 ![image](https://user-images.githubusercontent.com/71235453/230817196-4160d388-f92a-4d4a-9433-0a282b2cb31f.png)
 
+Next, we create the virtual environment
+
+```
+python3 -m venv venv
+source venv/bin/activate
+```
+
+Install wheel using pip
+
+* pip3 install wheel
+
+Install other requirements
+
+* pip3 install Flask
+* pip3 install pyOpenSSL
+* pip3 install requests_oauthlib
+
+Now we run the app
+
+* python3 webapp.py
+
+Output should look like this:
+
+![image](https://user-images.githubusercontent.com/71235453/231046075-71a7b8a9-7119-437f-a2e4-7e386535e53a.png)
+
+Now we connect to the app
+
+Open firefox, and before you do anything else right click and inspect the element. go to the network segment and go to settings and click 'persist logs'
+
+Now, browse to https://127.0.0.1:5000 and watch as Github authorized your application.
+
 
 ***
 
@@ -127,5 +158,12 @@ The issue ended up being my default gateway. It was set to my Vyos VRRP address 
 ![image](https://user-images.githubusercontent.com/71235453/230820633-72018e4e-4f87-482f-859d-b82bfca4fe0b.png)
 
 5. While I do have successful GET packets, I only have 4 packets that lead to two locations so I assume that this is not the intended information I am supposed to be retrieving. 
+
+6. Application uploaded to github check
+
+7. 
+![image](https://user-images.githubusercontent.com/71235453/231043106-290dac63-6838-44b5-83fe-e88dd760aeff.png)
+
+8. 
 
 
