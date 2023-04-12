@@ -22,5 +22,24 @@ All of the code for this is linked in the Code section.
 
 # Ansible
 
+We set up ansible in an earlier module, however if you don't want to go back to that module and don't have it installed already I'll throw the stuff in here real quick.
+
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+```
+
+After this, we type
+
+```
+cat >> ~/.ansible.cfg << EOF     # this is how we write to a new file without opening it. It is more verbose and easy to use than just                                                              
+[defaults]                         echoing everything into a file or appending it
+host_key_checking = false
+EOF
+```
+
 
 
