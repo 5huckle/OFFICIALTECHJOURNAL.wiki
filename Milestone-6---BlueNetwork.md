@@ -35,11 +35,20 @@ ansible --version
 After this, we type
 
 ```
-cat >> ~/.ansible.cfg << EOF     # this is how we write to a new file without opening it. It is more verbose and easy to use than just                                                              
-[defaults]                         echoing everything into a file or appending it
+cat >> ~/.ansible.cfg << EOF                                            
+[defaults]
 host_key_checking = false
 EOF
 ```
+this is how we write to a new file without opening it. It is more verbose and easy to use than just echoing everything into a file or appending it.
+
+***
+
+## Deliverables
+
+### Milestone 6.3 Ansible Ping
+
+![image](https://user-images.githubusercontent.com/71235453/231481318-89080eba-3137-47b2-bb4b-660707837cbd.png)
 
 
 
