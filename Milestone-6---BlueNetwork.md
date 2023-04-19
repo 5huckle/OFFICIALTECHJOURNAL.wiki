@@ -46,9 +46,11 @@ this is how we write to a new file without opening it. It is more verbose and ea
 
 ## Deliverables
 
-### Milestone 6.3 Ansible Ping
+* Milestone 6.3 Ansible Ping
 
 ![image](https://user-images.githubusercontent.com/71235453/231481318-89080eba-3137-47b2-bb4b-660707837cbd.png)
 
+* Ansible playbook + Get-ip 
+![image](https://user-images.githubusercontent.com/71235453/233132330-54c30931-acbe-4cab-8382-e55c6ca2fb31.png)
 
 
