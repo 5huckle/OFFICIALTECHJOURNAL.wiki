@@ -2,6 +2,8 @@
 
 This lab is focused on Windows Admin Center. We will be setting it up and using it to manage systems. 
 
+Domain User: jibreel.diaz
+
 **Pre Reqs**
 
 * AD01
