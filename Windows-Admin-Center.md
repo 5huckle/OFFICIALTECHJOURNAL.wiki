@@ -11,7 +11,7 @@ This lab is focused on Windows Admin Center. We will be setting it up and using 
   * IP is 10.0.5.5/24
     * Note: For this lab in particular, we experienced widespread issues trying to configure the network using sconfig. The solution to this is to use the gui to manually set the IP address instead of doing it from the command line
   * Install AD/DS, providing a domain of yourname.local
-      * Use Server Manager
+     * Use Server Manager
   * DHCP is a good idea (On your LAN only), you can either integrate that within AD or on one of your linux lan systems
   * Create a named Domain Admin and a named Domain User
 * FS01
