@@ -31,3 +31,6 @@ Domain User: jibreel.diaz
 
 ***
 
+## Windows Admin Center
+
+On FS01, open Server Manager. This time, do not close the pop up that appears and instead read it, it should be telling you about Windows Admin Center
