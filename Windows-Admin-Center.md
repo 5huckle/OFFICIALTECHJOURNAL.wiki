@@ -6,9 +6,10 @@ This lab is focused on Windows Admin Center. We will be setting it up and using 
 
 * AD01
   * Make sure system is on your LAN Network
-  * Before configuring Networking, use sconfig to turn updates to Manual* * Set Timezone to be EST
+  * _**Before configuring Networking**_, use sconfig to turn updates to Manual* * Set Timezone to be EST
   * Set the Hostname to be AD01
   * IP is 10.0.5.5/24
+    * Note: For this lab in particular, we experienced widespread issues trying to configure the network using sconfig. The solution to this is to use the gui to manually set the IP address instead of doing it from the command line
   * Install AD/DS, providing a domain of yourname.local
   * DHCP is a good idea (On your LAN only), you can either integrate that within AD or on one of your linux lan systems
   * Create a named Domain Admin and a named Domain User
@@ -23,3 +24,6 @@ This lab is focused on Windows Admin Center. We will be setting it up and using 
   * Make sure system is on your LAN Network
   * Joined to your domain
   * DHCP is a nice touch but not required
+
+***
+
