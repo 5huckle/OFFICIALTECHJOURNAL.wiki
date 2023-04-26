@@ -64,11 +64,13 @@ After these are done installing, go back to the home screen by clicking on Windo
 
 Deliverable 1:
 
-I could not get WKS to connect for some reason. I also could not get WKS and FS to see eachother on the net work which was kind of strange. But AD and FS worked no problem
+Computers and Servers in Windows Admin Center
 
-![image](https://user-images.githubusercontent.com/71235453/234454486-94dd78d4-b311-46be-bf94-404d61328644.png)
+![image](https://user-images.githubusercontent.com/71235453/234614691-ae1d29d8-8d42-45df-9130-5be9ab8ecf0c.png)
 
 Deliverable 2:
+
+Installing DNS and AD DS on FS01 Windows Admin Center
 
 ![image](https://user-images.githubusercontent.com/71235453/234465696-ccc80c28-2875-4aee-ac29-24b774fe61c5.png)
 
