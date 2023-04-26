@@ -28,6 +28,11 @@ Domain User: jibreel.diaz
   * Make sure system is on your LAN Network
   * Joined to your domain
   * DHCP is a nice touch but not required
+  * Turn on network discovery
+    * Control Panel > Network and Internet > Network and Sharing Center > Advanced Sharing Settings
+
+![image](https://user-images.githubusercontent.com/71235453/234447820-e8b84523-7fb0-4140-baa0-d2e3317a9a92.png)
+
 
 ***
 
