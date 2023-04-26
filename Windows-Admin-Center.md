@@ -46,3 +46,15 @@ You will be prompted to log in. You can use any credentials that you can use to 
 
 Now we can start using Windows Admin Center!
 
+***
+
+## Deliverables
+
+Deliverable 1:
+
+I could not get WKS to connect for some reason. I also could not get WKS and FS to see eachother on the net work which was kind of strange. But AD and FS worked no problem
+
+![image](https://user-images.githubusercontent.com/71235453/234454486-94dd78d4-b311-46be-bf94-404d61328644.png)
+
+
+
