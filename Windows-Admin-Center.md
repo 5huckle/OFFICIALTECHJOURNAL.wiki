@@ -35,3 +35,9 @@ Domain User: jibreel.diaz
 
 On FS01, open Server Manager. This time, do not close the pop up that appears and instead read it, it should be telling you about Windows Admin Center. The pop up should contain a link that takes you to 'aka.ms/WindowsAdminCenter'. Follow the pages and links to find the download for Windows Admin Center, then download it. Once it is downloaded, run the program and run through the setup wizard selecting all the defaults. When it is done, it will give you a link to your new Admin Center page.
 
+You will be prompted to log in. You can use any credentials that you can use to log in to FS01. Then, just let the page sit for a minute or two while it installs updates, it will then tell you it has to restart. 
+
+![image](https://user-images.githubusercontent.com/71235453/234443614-444b2c85-890a-47ee-afb4-179078ba01f7.png)
+
+Now we can start using Windows Admin Center!
+
