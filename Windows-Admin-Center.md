@@ -46,6 +46,18 @@ You will be prompted to log in. You can use any credentials that you can use to 
 
 Now we can start using Windows Admin Center!
 
+### Adding Functionality
+
+Go to Settings > Extensions and look up Active Directory and DNS (separately)
+
+![image](https://user-images.githubusercontent.com/71235453/234463219-c143d993-203f-46ef-83b5-76c50df40aa9.png)
+
+After these are done installing, go back to the home screen by clicking on Windows Admin center in the top right corner. Click on AD01, it will bring up a screen called 'Tools' that has a bunch of management control tools on the left hand sidebar. The top one should be Active Directory, it may take a minute to register. Click on Active Directory > Browse > Computers and you will find this
+
+![image](https://user-images.githubusercontent.com/71235453/234465696-ccc80c28-2875-4aee-ac29-24b774fe61c5.png)
+
+![image](https://user-images.githubusercontent.com/71235453/234466573-20f2893e-f1c0-49d8-9366-c93b3f176fb3.png)
+
 ***
 
 ## Deliverables
@@ -55,6 +67,17 @@ Deliverable 1:
 I could not get WKS to connect for some reason. I also could not get WKS and FS to see eachother on the net work which was kind of strange. But AD and FS worked no problem
 
 ![image](https://user-images.githubusercontent.com/71235453/234454486-94dd78d4-b311-46be-bf94-404d61328644.png)
+
+Deliverable 2:
+
+![image](https://user-images.githubusercontent.com/71235453/234465696-ccc80c28-2875-4aee-ac29-24b774fe61c5.png)
+
+![image](https://user-images.githubusercontent.com/71235453/234466573-20f2893e-f1c0-49d8-9366-c93b3f176fb3.png)
+
+Deliverable 3:
+
+
+
 
 
 
