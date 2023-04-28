@@ -78,7 +78,9 @@ Installing DNS and AD DS on FS01 Windows Admin Center
 
 Deliverable 3:
 
+For deliverable 3, I needed to change the logon user from jibreel-adm@jibreel.local to JIBREEL\jibreel-adm. I made the mistake of using / instead of \ which really delayed me in finding the solution. You change your logon user by selecting the check box next to the server you want to change the logon name of, then hit 'Manage As', then type in JIBREEL\jibreel-adm. 
 
+![image](https://user-images.githubusercontent.com/71235453/235050125-dc490871-1433-49ea-aa57-23c81321dc08.png)
 
 
 
