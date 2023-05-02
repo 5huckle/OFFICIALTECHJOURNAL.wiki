@@ -59,6 +59,19 @@ Remove test database and access to it? [Y/n] Y
 Reload privilege tables now? [Y/n] Y
 ```
 
+```
+removal
+
+sudo apt-get purge mariadb-* 
+sudo apt-get autoremove
+sudo apt-get autoclean
+```
 
 This worked on every box, but restarting the service failed after configuration. After removing all files associated with mariadb and galera it still failed repeatedly.
+
+![image](https://user-images.githubusercontent.com/71235453/235718312-811622fa-8244-4bdb-a3c6-499afb5da622.png)
+
+![image](https://user-images.githubusercontent.com/71235453/235718509-43570239-2530-4fb0-9548-b58c0ca53bf6.png)
+
+
 
