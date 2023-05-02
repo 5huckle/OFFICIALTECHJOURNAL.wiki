@@ -110,4 +110,25 @@ I used [this](https://www.tecmint.com/enable-apache-userdir-module-on-rhel-cento
 
 ### Deliverable 9 SSH from xubuntu - rocky over port 2222
 
+I used [this](https://computingforgeeks.com/change-ssh-port-centos-rhel-fedora-with-selinux/) guide for setup. I had to change /etc/sshd/sshd_conf, use a oneliner for semanage, and open port 2222 on firewall-cmd
+
+![image](https://user-images.githubusercontent.com/71235453/235746792-140bbc0a-c2fe-4a6a-93c8-8208ca10a9e9.png)
+
+### Deliverable 10 selinux error for su 
+
+![image](https://user-images.githubusercontent.com/71235453/235749130-656ca933-f08c-41dc-90ef-0dfe608a133d.png)
+
+![image](https://user-images.githubusercontent.com/71235453/235752456-7b48a34b-8534-425a-998c-d8e24d62da33.png)
+
+### Deliverable 11 find a log entry that selinux prevented a script
+
+![image](https://user-images.githubusercontent.com/71235453/235754081-5099f348-aa4a-4735-968a-69b3d11740b7.png)
+
+![image](https://user-images.githubusercontent.com/71235453/235754181-3e41b9db-60f2-40b6-9005-e61c478c9ede.png)
+
+### Deliverable 12 PERM SUDOERS ERROR
+
+![image](https://user-images.githubusercontent.com/71235453/235757453-c74317aa-a837-43d4-8ebc-7a447f197427.png)
+
+
 
