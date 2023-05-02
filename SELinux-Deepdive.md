@@ -22,6 +22,35 @@ First, lets install packages
 sudo yum install policycoreutils policycoreutils-python-utils selinux-policy selinux-policy-targeted libselinux-utils setroubleshoot-server setools setools-console mcstrans
 ```
 
+Add the following users to your Rocky VM:
+* regularuser
+* switcheduser
+* guestuser
+* restrictedduser
+
+***
+
+augmenting ls -l with a Z shows selinux information.
+sos.conf has a 
+* selinux user of system_u
+* a role of object_r and 
+* a type of etc_t.  
+* The remaining :s0 has to do with security levels when implementing a multi level secure system (MLS) which is beyond the scope of this lab.
+
+home directories have a selinux 
+* user of unconfined_u, 
+* a role of object_r and
+* a type of user_home_dir_t.
+
+***
+## Process Contexts
+
+Process contexts are a bit different. 
+* user and role SELinux attributes are the same.  
+* httpd_t and ftpd_t are considered process domains and not types.  
+
+Try ps -efZ to show the process contexts.
+
 ***
 
 ## Deliverables
