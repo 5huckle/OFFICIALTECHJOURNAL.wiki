@@ -8,7 +8,7 @@ Find (or write) a tiered Web Application that makes use of a remote relational d
 
 ## Steps
 
-1. Set up networking on u1, u2, u3
+1. Set up networking on u1, u2, u3 using netplan
 2. 
 
 
