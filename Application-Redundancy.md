@@ -16,3 +16,6 @@ Find (or write) a tiered Web Application that makes use of a remote relational d
 
 Use netplan to assign U1,2,3 addresses of 10.0.5.201,202,203 respectively
 
+
+### MariaDB
+
