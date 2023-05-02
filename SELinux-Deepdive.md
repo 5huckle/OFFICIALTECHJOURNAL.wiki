@@ -104,3 +104,10 @@ I can't really do deliverable 7 as I was always able to access the file, there w
 ### Deliverable 8 UserDirs
 
 I used [this](https://www.tecmint.com/enable-apache-userdir-module-on-rhel-centos-fedora/) guide to do the configurations necessary for setup
+
+![image](https://user-images.githubusercontent.com/71235453/235744746-2035c515-84c4-41a2-a567-1eb6c932f2e2.png)
+
+
+### Deliverable 9 SSH from xubuntu - rocky over port 2222
+
+
