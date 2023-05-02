@@ -42,6 +42,10 @@ home directories have a selinux
 * a role of object_r and
 * a type of user_home_dir_t.
 
+Type ls -lZ /home
+
+![image](https://user-images.githubusercontent.com/71235453/235728555-569bfc9f-5236-46bc-82be-778ea447614f.png)
+
 ***
 ## Process Contexts
 
@@ -51,11 +55,49 @@ Process contexts are a bit different.
 
 Try ps -efZ to show the process contexts.
 
+![image](https://user-images.githubusercontent.com/71235453/235728334-ed41ad2e-1a67-4be0-8453-449f72e14f06.png)
+
 ***
 
 ## Deliverables
 
-### Deliverable 1
+### Deliverable 1 Screenshot of webpage from xubuntu box
 
 ![image](https://user-images.githubusercontent.com/71235453/235723781-b7766b63-9758-4de4-9a4f-68991487c084.png)
+
+### Deliverable 2 process domain highlighted
+
+![image](https://user-images.githubusercontent.com/71235453/235730391-712924e6-f701-4038-abbc-26c897e6f7dd.png)
+
+### Deliverable 3 selinux type for /var/www/html/index.html
+
+![image](https://user-images.githubusercontent.com/71235453/235731929-3d2e163d-01f6-446d-ab03-3c6c66c9cb67.png)
+
+### Deliverable 4 screenshot redhat release from xubuntu box
+
+![image](https://user-images.githubusercontent.com/71235453/235732521-3268ec90-d688-4b5f-bdbe-dfbc01e599be.png)
+
+### Deliverable 5 
+
+it changed users from unconfined_u to system_u, the copy operand may change the owner of a file
+
+### Deliverable 6 
+
+![image](https://user-images.githubusercontent.com/71235453/235734313-42fa06cb-3b21-47b6-b4ca-7f19bbad06a8.png)
+
+There was no error while accessing this
+
+* selinux type associated with moved file
+  * 
+![image](https://user-images.githubusercontent.com/71235453/235735593-ba3742a8-6a0a-4d88-bd3d-0527c39cbbec.png)
+
+
+* what happens to selinux context when you move a file?
+  * it changes the associated type
+
+### Deliverable 7 examine /var/log/audit/audit.log
+
+I can't really do deliverable 7 as I was always able to access the file, there were never any error logs or changes I needed to make to allow this. 
+
+![image](https://user-images.githubusercontent.com/71235453/235734313-42fa06cb-3b21-47b6-b4ca-7f19bbad06a8.png)
 
