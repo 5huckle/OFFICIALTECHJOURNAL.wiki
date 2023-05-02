@@ -14,6 +14,16 @@
 
 ***
 
+## SELinux
+
+First, lets install packages
+
+```
+sudo yum install policycoreutils policycoreutils-python-utils selinux-policy selinux-policy-targeted libselinux-utils setroubleshoot-server setools setools-console mcstrans
+```
+
+***
+
 ## Deliverables
 
 ### Deliverable 1
