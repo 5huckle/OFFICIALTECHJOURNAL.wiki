@@ -101,3 +101,6 @@ I can't really do deliverable 7 as I was always able to access the file, there w
 
 ![image](https://user-images.githubusercontent.com/71235453/235734313-42fa06cb-3b21-47b6-b4ca-7f19bbad06a8.png)
 
+### Deliverable 8 UserDirs
+
+I used [this](https://www.tecmint.com/enable-apache-userdir-module-on-rhel-centos-fedora/) guide to do the configurations necessary for setup
