@@ -153,4 +153,6 @@ Attempted solution for importing the module:
 
 This seemed like a solution, however upon changing the vm-cloner function and saving the file and importing the module, nothing had been changed so I deemed that this didn't work. I also attempted to manually and statically input every variable into a new one and attempt to run the new-vm cmdlet from the powershell command line, I just ended up encountering the same issue I faced initially where the operation is not supported on the object for some reason. I attempted troubleshooting attempts with peers as well as instructors and no one was able to figure out these two issues. I don't know where they came from, my system seems to have just broken out of nowhere. 
 
+![image](https://user-images.githubusercontent.com/71235453/236035495-a939f04c-7e5a-4912-a1bc-5ddbef882b0c.png)
 
+Other functions worked, just not my vm-cloner and I'm not sure why.
