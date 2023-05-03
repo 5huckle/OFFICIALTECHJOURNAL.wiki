@@ -133,3 +133,24 @@ Ansible:
 Problems:
 - Nat Destination rule forwarding all SSH traffic to 10.0.17.200 which included ansible traffic
 - SSH key was all out of wack, had to create one on xubuntu-wan, run 'ssh-keygen -f "/home/jibreel/.ssh/known_hosts" -R "10.0.5.x"
+
+*** 
+
+Even more problems:
+
+I ran into an issue where my vm-cloner function was no longer able to clone any VM.
+![image](https://user-images.githubusercontent.com/71235453/236028469-91ea1a6e-1529-478a-939e-32a0f5091e2b.png)
+
+This is an issue I have not yet managed to fix, however in my attempts a new error appeared.
+
+I was unable to import my 480-utils module, therefore I was unable to update my code to attempt new scripts. 
+![image](https://user-images.githubusercontent.com/71235453/236031577-fbc928f7-aa74-4018-9d19-cbb081c5e423.png)
+
+I did make a number of attempts to rectify the situation.
+
+Attempted solution for importing the module:
+![image](https://user-images.githubusercontent.com/71235453/236028041-39a1db0c-ee2b-4d0b-a9b4-ee0ac6e3b500.png)
+
+This seemed like a solution, however upon changing the vm-cloner function and saving the file and importing the module, nothing had been changed so I deemed that this didn't work. I also attempted to manually and statically input every variable into a new one and attempt to run the new-vm cmdlet from the powershell command line, I just ended up encountering the same issue I faced initially where the operation is not supported on the object for some reason. I attempted troubleshooting attempts with peers as well as instructors and no one was able to figure out these two issues. I don't know where they came from, my system seems to have just broken out of nowhere. 
+
+
