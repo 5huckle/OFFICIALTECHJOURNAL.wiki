@@ -121,3 +121,11 @@ Create a new ansible playbook for Rocky Linux, the playbook should:
 
 [Ansible Code](https://github.com/5huckle/OFFICIALTECHJOURNAL/tree/main/Ansible)
 
+*** 
+
+### Troubleshooting
+
+Ansible:
+- Claims it's working when it wasn't
+- Is working but for the wrong box
+- nmcli wont work
