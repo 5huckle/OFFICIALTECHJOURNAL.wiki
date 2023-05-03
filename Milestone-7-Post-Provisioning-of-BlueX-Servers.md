@@ -129,3 +129,7 @@ Ansible:
 - Claims it's working when it wasn't
 - Is working but for the wrong box
 - nmcli wont work
+
+Problems:
+- Nat Destination rule forwarding all SSH traffic to 10.0.17.200 which included ansible traffic
+- SSH key was all out of wack, had to create one on xubuntu-wan, run 'ssh-keygen -f "/home/jibreel/.ssh/known_hosts" -R "10.0.5.x"
