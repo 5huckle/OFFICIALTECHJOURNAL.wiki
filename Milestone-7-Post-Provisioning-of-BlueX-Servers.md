@@ -167,7 +167,13 @@ Browse to this website and pick this license:
 
 ![image](https://user-images.githubusercontent.com/71235453/236338494-d304774c-2c2e-453a-8da4-1c77ed41dc89.png)
 
-
 ![image](https://user-images.githubusercontent.com/71235453/236336797-e70f5ddc-7601-4917-bb15-92a5793fc0b4.png)
+
+Go into vCenter and to go Manage, then add the license that you requested. This may take a few minutes to receive the license key, but afterwards just add the license and assign the license to your esxi host. 
+
+Remove the host from your vcenter, then readd it.
+
+
+
 
 
