@@ -156,3 +156,18 @@ This seemed like a solution, however upon changing the vm-cloner function and sa
 ![image](https://user-images.githubusercontent.com/71235453/236035495-a939f04c-7e5a-4912-a1bc-5ddbef882b0c.png)
 
 Other functions worked, just not my vm-cloner and I'm not sure why.
+
+SOLUTION (posssibly):
+
+After some digging around, I found out that my vCenter license had expired. I had to go back to a previous lab where we installed the licensing for the vCenters and pick the one again. 
+
+![image](https://user-images.githubusercontent.com/71235453/236336738-12262c59-42a3-4263-99fa-f6571678446c.png)
+
+Browse to this website and pick this license:
+
+![image](https://user-images.githubusercontent.com/71235453/236338494-d304774c-2c2e-453a-8da4-1c77ed41dc89.png)
+
+
+![image](https://user-images.githubusercontent.com/71235453/236336797-e70f5ddc-7601-4917-bb15-92a5793fc0b4.png)
+
+
