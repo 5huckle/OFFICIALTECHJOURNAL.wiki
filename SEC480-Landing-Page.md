@@ -13,3 +13,5 @@
 [Milestone 6 - BlueNetwork](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Milestone-6---BlueNetwork)
 
 [Milestone 7 - Post-Provisioning BlueX Servers](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Milestone-7-Post-Provisioning-of-BlueX-Servers)
+
+[Milestone 9 - Blue1.local](https://github.com/5huckle/OFFICIALTECHJOURNAL/wiki/Milestone-9-Blue1.local)
