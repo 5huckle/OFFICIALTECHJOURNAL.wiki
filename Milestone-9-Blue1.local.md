@@ -8,9 +8,11 @@ Goals:
 
 ## Step one
 
-Using 480-utils, use the vm-cloner function to create a copy of server.2019.gui.base, set the network, and start the machine
+Using 480-utils, use the vm-cloner function to create a copy of server.2019.gui.base, set the network, and start the machine. Name it dc-blue1
 
 ![image](https://user-images.githubusercontent.com/71235453/236575387-ead65625-c4c9-47b0-9548-398aeac02fb3.png)
+
+I had to manually add a network adapter to dc-blue1 and change it to 480-WAN
 
 
 Create a new function in 480-utils that can set a static IP for Windows using Invoke-VMscript powercli function
