@@ -17,4 +17,12 @@ I had to manually add a network adapter to dc-blue1 and change it to 480-WAN
 
 Create a new function in 480-utils that can set a static IP for Windows using Invoke-VMscript powercli function
 
+***
+
+## Step two: Ansible
+
+I have the code linked [here](https://github.com/5huckle/OFFICIALTECHJOURNAL/tree/main/Ansible) within the inventory and yml folders.
+
+![image](https://user-images.githubusercontent.com/71235453/236657106-0d3fc7e2-1f6c-437a-ae57-6522f23aea28.png)
+
 
